@@ -36,3 +36,4 @@ INTERVIEW / REJECTED / OFFER.
 - (2026-11-22) Managing Director, Internal Learning, Culture & Development (Remote) — Instruction Partners — $166,000 — https://to.indeed.com/aag2m92nystz — PREPARED
 - (2026-11-24) Site Director (Columbia, SC — local) — DCM Services — $110,000–$120,000 — https://to.indeed.com/aanmwbmsnmrd — PREPARED
 - (2026-11-28) Director of Education & Enablement (Remote, Eastern-pref) — Vision Government Solutions — $140,000–$165,000 — https://to.indeed.com/aam6hk8jnd44 — PREPARED
+- (2026-12-01) Director, Talent Management (Remote) — Raytheon / RTX — $186,200–$353,800 — https://to.indeed.com/aajbnsjt4d92 — PREPARED
