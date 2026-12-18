@@ -39,3 +39,4 @@ INTERVIEW / REJECTED / OFFER.
 - (2026-12-01) Director, Talent Management (Remote) — Raytheon / RTX — $186,200–$353,800 — https://to.indeed.com/aajbnsjt4d92 — PREPARED
 - (2026-12-04) Director, Employee Performance & Change Management (Remote) — MRO Corporation — $155,500–$210,100 — https://to.indeed.com/aadzdvq4tjpd — PREPARED
 - (2026-12-05) Director, Agent Training & Development (Columbia, SC — local) — Unum / Colonial Life — $89,900–$169,900 — https://to.indeed.com/aajdh2kxzsdl — PREPARED
+- (2026-12-18) Director, AI Learning (Remote) — RTX / Raytheon — $186,200–$353,800 — https://to.indeed.com/aaxxhqm6tjrv — PREPARED
