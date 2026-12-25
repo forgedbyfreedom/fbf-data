@@ -41,3 +41,4 @@ INTERVIEW / REJECTED / OFFER.
 - (2026-12-05) Director, Agent Training & Development (Columbia, SC — local) — Unum / Colonial Life — $89,900–$169,900 — https://to.indeed.com/aajdh2kxzsdl — PREPARED
 - (2026-12-18) Director, AI Learning (Remote) — RTX / Raytheon — $186,200–$353,800 — https://to.indeed.com/aaxxhqm6tjrv — PREPARED
 - (2026-12-22) Director, Columbia Regional Office (SES) — US Veterans Benefits Administration (Columbia, SC — local) — $151,661–$228,000 — https://to.indeed.com/aad74wpd4v9x — PREPARED
+- (2026-12-25) Sr. Director, Organizational Development & Employee Experience (Remote) — TerrAscend — $172,500–$225,000 — https://to.indeed.com/aav6s6b4rdl9 — PREPARED (tailored from role scope; JD not pulled — verify vs live posting)
