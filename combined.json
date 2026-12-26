@@ -1,5 +1,5 @@
 {
-  "timestamp": "20261225_2106",
+  "timestamp": "20261226_0308",
   "count": 54,
   "data": [
     {
@@ -110,15 +110,15 @@
       "spread": -3.5,
       "favorite": "CHI -3.5",
       "underdog": "GB +3.5",
-      "tagged_at": "2026-12-25T21:06:29.710493+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885863+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Mostly Cloudy",
         "description": "",
-        "temperatureF": 33,
-        "temp": 33,
-        "windSpeedMph": 15.0,
-        "wind": 15.0,
-        "rainChancePct": 0
+        "temperatureF": 37,
+        "temp": 37,
+        "windSpeedMph": 20.0,
+        "wind": 20.0,
+        "rainChancePct": 1
       },
       "weatherRisk": {
         "risk": 1
@@ -129,7 +129,7 @@
           "status": "Questionable",
           "position": "RB",
           "unavailable": false,
-          "reported_at": "2026-12-25T20:55Z"
+          "reported_at": "2026-12-25T22:55Z"
         },
         {
           "player": "Jonah Jackson",
@@ -204,6 +204,13 @@
       ],
       "away_injuries": [
         {
+          "player": "Kevin Zeitler",
+          "status": "Questionable",
+          "position": "G",
+          "unavailable": false,
+          "reported_at": "2026-12-25T21:08Z"
+        },
+        {
           "player": "Kaleb Johnson",
           "status": "Out",
           "position": "RB",
@@ -265,19 +272,12 @@
           "position": "TE",
           "unavailable": true,
           "reported_at": "2026-12-17T16:58Z"
-        },
-        {
-          "player": "Josh Whyle",
-          "status": "Injured Reserve",
-          "position": "TE",
-          "unavailable": true,
-          "reported_at": "2026-12-14T21:52Z"
         }
       ],
       "injury_count_home": 9,
-      "injury_count_away": 10,
+      "injury_count_away": 9,
       "injury_questionable_home": 2,
-      "injury_questionable_away": 0,
+      "injury_questionable_away": 1,
       "injury_recent_home": 9,
       "injury_recent_away": 7,
       "ref_home_bias": 1.164,
@@ -339,9 +339,9 @@
         "slug": "buffalo-bills",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png"
       },
-      "home_score": null,
-      "away_score": null,
-      "total_points": 0,
+      "home_score": 20.0,
+      "away_score": 24.0,
+      "total_points": 44.0,
       "odds": {
         "details": "BUF -3",
         "spread": 3.0,
@@ -411,9 +411,9 @@
         {
           "name": "Stephen Ray",
           "role": {
-            "name": "Line Judge",
-            "displayName": "Line Judge",
-            "id": "113"
+            "name": "Down Judge",
+            "displayName": "Down Judge",
+            "id": "112"
           }
         }
       ],
@@ -426,20 +426,27 @@
       "spread": -3.0,
       "favorite": "BUF -3.0",
       "underdog": "DEN +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710510+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885882+00:00",
       "weather": {
         "summary": "Mostly Cloudy",
         "description": "",
-        "temperatureF": 51,
-        "temp": 51,
-        "windSpeedMph": 5.0,
-        "wind": 5.0,
-        "rainChancePct": 0
+        "temperatureF": 36,
+        "temp": 36,
+        "windSpeedMph": 7.0,
+        "wind": 7.0,
+        "rainChancePct": 7
       },
       "weatherRisk": {
         "risk": 0
       },
       "home_injuries": [
+        {
+          "player": "Riley Moss",
+          "status": "Questionable",
+          "position": "CB",
+          "unavailable": false,
+          "reported_at": "2026-12-25T23:10Z"
+        },
         {
           "player": "Sam Ehlinger",
           "status": "Out",
@@ -564,7 +571,7 @@
       ],
       "injury_count_home": 7,
       "injury_count_away": 10,
-      "injury_questionable_home": 0,
+      "injury_questionable_home": 1,
       "injury_questionable_away": 0,
       "injury_recent_home": 7,
       "injury_recent_away": 8,
@@ -574,11 +581,11 @@
       "ref_penalties_per_game": 0,
       "ref_penalty_detail": {},
       "ref_crew_chief": "Max Causey",
-      "h2h_margin_avg": 2.0,
-      "rest_diff_days": -1,
-      "elo_diff": -63.3,
-      "home_elo": 1629.0,
-      "away_elo": 1692.3,
+      "h2h_margin_avg": -1.0,
+      "rest_diff_days": 0,
+      "elo_diff": -79.7,
+      "home_elo": 1620.8,
+      "away_elo": 1700.5,
       "travel_km": 2210.2,
       "power_diff": -7.0,
       "off_def_mismatch": -6.4,
@@ -627,13 +634,13 @@
         "slug": "los-angeles-rams",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png"
       },
-      "home_score": null,
-      "away_score": null,
-      "total_points": 0,
+      "home_score": 10.0,
+      "away_score": 10.0,
+      "total_points": 20.0,
       "odds": {
         "details": "SEA -3.5",
         "spread": -3.5,
-        "total": 38.5,
+        "total": 37.5,
         "provider": "DraftKings"
       },
       "venue": {
@@ -647,7 +654,64 @@
       },
       "neutral_site": false,
       "conference_game": false,
-      "officials": [],
+      "officials": [
+        {
+          "name": "Trawick Boger",
+          "role": {
+            "name": "Field Judge",
+            "displayName": "Field Judge",
+            "id": "111"
+          }
+        },
+        {
+          "name": "Adrian Hill",
+          "role": {
+            "name": "Referee",
+            "displayName": "Referee",
+            "id": "114"
+          }
+        },
+        {
+          "name": "Greg Steed",
+          "role": {
+            "name": "Back Judge",
+            "displayName": "Back Judge",
+            "id": "110"
+          }
+        },
+        {
+          "name": "Roy Ellison",
+          "role": {
+            "name": "Umpire",
+            "displayName": "Umpire",
+            "id": "116"
+          }
+        },
+        {
+          "name": "Julian Mapp",
+          "role": {
+            "name": "Line Judge",
+            "displayName": "Line Judge",
+            "id": "113"
+          }
+        },
+        {
+          "name": "Mike Carr",
+          "role": {
+            "name": "Down Judge",
+            "displayName": "Down Judge",
+            "id": "112"
+          }
+        },
+        {
+          "name": "Anthony Jeffries",
+          "role": {
+            "name": "Side Judge",
+            "displayName": "Side Judge",
+            "id": "115"
+          }
+        }
+      ],
       "fav_team": "Seattle Seahawks",
       "dog_team": "Los Angeles Rams",
       "fav_abbr": "SEA",
@@ -657,47 +721,75 @@
       "spread": -3.5,
       "favorite": "SEA -3.5",
       "underdog": "LAR +3.5",
-      "tagged_at": "2026-12-25T21:06:29.710518+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885889+00:00",
       "weather": {
-        "summary": "Mostly Sunny",
+        "summary": "Mostly Clear",
         "description": "",
-        "temperatureF": 47,
-        "temp": 47,
-        "windSpeedMph": 9.0,
-        "wind": 9.0,
-        "rainChancePct": 2
+        "temperatureF": 44,
+        "temp": 44,
+        "windSpeedMph": 6.0,
+        "wind": 6.0,
+        "rainChancePct": 0
       },
       "weatherRisk": {
         "risk": 0
       },
       "home_injuries": [
         {
-          "player": "Julian Neal",
-          "status": "Injured Reserve",
-          "position": "CB",
+          "player": "Irv Charles",
+          "status": "Out",
+          "position": "WR",
           "unavailable": true,
-          "reported_at": "2026-12-24T22:54Z"
+          "reported_at": "2026-12-26T00:00Z"
+        },
+        {
+          "player": "Nick Mullens",
+          "status": "Out",
+          "position": "QB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:56Z"
+        },
+        {
+          "player": "Chase Lundt",
+          "status": "Out",
+          "position": "OT",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:55Z"
+        },
+        {
+          "player": "Bobby Hart",
+          "status": "Out",
+          "position": "OT",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:55Z"
         },
         {
           "player": "Josh Jobe",
           "status": "Out",
           "position": "CB",
           "unavailable": true,
-          "reported_at": "2026-12-24T22:24Z"
+          "reported_at": "2026-12-25T23:55Z"
         },
         {
           "player": "Zach Charbonnet",
           "status": "Out",
           "position": "RB",
           "unavailable": true,
-          "reported_at": "2026-12-24T21:03Z"
+          "reported_at": "2026-12-25T23:55Z"
         },
         {
-          "player": "Irv Charles",
-          "status": "Questionable",
-          "position": "WR",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:38Z"
+          "player": "Deven Eastern",
+          "status": "Out",
+          "position": "DT",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:55Z"
+        },
+        {
+          "player": "Julian Neal",
+          "status": "Injured Reserve",
+          "position": "CB",
+          "unavailable": true,
+          "reported_at": "2026-12-24T22:54Z"
         },
         {
           "player": "George Holani",
@@ -709,18 +801,53 @@
       ],
       "away_injuries": [
         {
+          "player": "Emmanuel Forbes Jr.",
+          "status": "Questionable",
+          "position": "CB",
+          "unavailable": false,
+          "reported_at": "2026-12-26T02:00Z"
+        },
+        {
+          "player": "Ty Simpson",
+          "status": "Out",
+          "position": "QB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:57Z"
+        },
+        {
+          "player": "Brennan Presley",
+          "status": "Out",
+          "position": "WR",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:52Z"
+        },
+        {
+          "player": "Maximus Pulley",
+          "status": "Out",
+          "position": "S",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:52Z"
+        },
+        {
           "player": "Omar Speights",
           "status": "Out",
           "position": "LB",
           "unavailable": true,
-          "reported_at": "2026-12-24T22:35Z"
+          "reported_at": "2026-12-25T23:52Z"
         },
         {
-          "player": "Myles Garrett",
-          "status": "Questionable",
+          "player": "Larrell Murchison",
+          "status": "Out",
           "position": "DE",
-          "unavailable": false,
-          "reported_at": "2026-12-24T22:10Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:52Z"
+        },
+        {
+          "player": "Desjuan Johnson",
+          "status": "Out",
+          "position": "DE",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:52Z"
         },
         {
           "player": "Davante Adams",
@@ -744,20 +871,23 @@
           "reported_at": "2026-12-14T22:39Z"
         }
       ],
-      "injury_count_home": 4,
-      "injury_count_away": 4,
-      "injury_questionable_home": 1,
+      "injury_count_home": 9,
+      "injury_count_away": 9,
+      "injury_questionable_home": 0,
       "injury_questionable_away": 1,
-      "injury_recent_home": 3,
-      "injury_recent_away": 2,
-      "ref_home_bias": 0.0,
-      "ref_over_bias": 0.0,
-      "ref_consistency": 10.0,
-      "h2h_margin_avg": -2.2,
-      "rest_diff_days": 1,
-      "elo_diff": 28.5,
-      "home_elo": 1610.7,
-      "away_elo": 1582.2,
+      "injury_recent_home": 8,
+      "injury_recent_away": 6,
+      "ref_home_bias": 0.263,
+      "ref_over_bias": 0.021,
+      "ref_consistency": 13.7,
+      "ref_penalties_per_game": 0,
+      "ref_penalty_detail": {},
+      "ref_crew_chief": "Trawick Boger",
+      "h2h_margin_avg": -2.4,
+      "rest_diff_days": 0,
+      "elo_diff": 26.9,
+      "home_elo": 1609.9,
+      "away_elo": 1583.0,
       "travel_km": 1553.5,
       "power_diff": 0.1,
       "off_def_mismatch": -0.7,
@@ -780,10 +910,10 @@
       "fade_signal": 0,
       "public_home_pct": 50,
       "spread_delta": 1.0,
-      "total_delta": -2.0,
+      "total_delta": -3.0,
       "spread_direction": "toward_underdog",
       "total_direction": "down",
-      "spread_moves": 5
+      "spread_moves": 6
     },
     {
       "sport": "ncaaf",
@@ -836,14 +966,14 @@
       "spread": -2.5,
       "favorite": "NU -2.5",
       "underdog": "UVA +2.5",
-      "tagged_at": "2026-12-25T21:06:29.710522+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885893+00:00",
       "weather": {
-        "summary": "Partly Sunny",
+        "summary": "Partly Cloudy",
         "description": "",
         "temperatureF": 36,
         "temp": 36,
-        "windSpeedMph": 21.0,
-        "wind": 21.0,
+        "windSpeedMph": 18.0,
+        "wind": 18.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -917,8 +1047,8 @@
       "away_score": null,
       "total_points": 0,
       "odds": {
-        "details": "JMU -5.5",
-        "spread": 5.5,
+        "details": "JMU -6.5",
+        "spread": 6.5,
         "total": 50.5,
         "provider": "DraftKings"
       },
@@ -938,23 +1068,23 @@
       "dog_team": "Pittsburgh Panthers",
       "fav_abbr": "JMU",
       "dog_abbr": "PITT",
-      "fav_spread": -5.5,
-      "dog_spread": 5.5,
-      "spread": -5.5,
-      "favorite": "JMU -5.5",
-      "underdog": "PITT +5.5",
-      "tagged_at": "2026-12-25T21:06:29.710526+00:00",
+      "fav_spread": -6.5,
+      "dog_spread": 6.5,
+      "spread": -6.5,
+      "favorite": "JMU -6.5",
+      "underdog": "PITT +6.5",
+      "tagged_at": "2026-12-26T03:08:30.885898+00:00",
       "weather": {
-        "summary": "Mostly Sunny",
+        "summary": "Mostly Clear",
         "description": "",
-        "temperatureF": 41,
-        "temp": 41,
-        "windSpeedMph": 12.0,
-        "wind": 12.0,
+        "temperatureF": 34,
+        "temp": 34,
+        "windSpeedMph": 18.0,
+        "wind": 18.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
-        "risk": 0
+        "risk": 1
       },
       "home_injuries": [],
       "away_injuries": [],
@@ -993,11 +1123,11 @@
       "public_side": "",
       "fade_signal": 0,
       "public_home_pct": 50,
-      "spread_delta": -2.0,
+      "spread_delta": -3.0,
       "total_delta": -1.0,
       "spread_direction": "toward_favorite",
       "total_direction": "down",
-      "spread_moves": 4
+      "spread_moves": 5
     },
     {
       "sport": "ncaaf",
@@ -1024,8 +1154,8 @@
       "away_score": null,
       "total_points": 0,
       "odds": {
-        "details": "UNC -7",
-        "spread": -7.0,
+        "details": "UNC -7.5",
+        "spread": -7.5,
         "total": 47.5,
         "provider": "DraftKings"
       },
@@ -1045,19 +1175,19 @@
       "dog_team": "Illinois Fighting Illini",
       "fav_abbr": "UNC",
       "dog_abbr": "ILL",
-      "fav_spread": -7.0,
-      "dog_spread": 7.0,
-      "spread": -7.0,
-      "favorite": "UNC -7.0",
-      "underdog": "ILL +7.0",
-      "tagged_at": "2026-12-25T21:06:29.710529+00:00",
+      "fav_spread": -7.5,
+      "dog_spread": 7.5,
+      "spread": -7.5,
+      "favorite": "UNC -7.5",
+      "underdog": "ILL +7.5",
+      "tagged_at": "2026-12-26T03:08:30.885901+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 43,
-        "temp": 43,
-        "windSpeedMph": 10.0,
-        "wind": 10.0,
+        "temperatureF": 33,
+        "temp": 33,
+        "windSpeedMph": 5.0,
+        "wind": 5.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -1100,11 +1230,11 @@
       "public_side": "",
       "fade_signal": 0,
       "public_home_pct": 50,
-      "spread_delta": -0.5,
+      "spread_delta": -1.0,
       "total_delta": 0,
-      "spread_direction": "stable",
+      "spread_direction": "toward_favorite",
       "total_direction": "stable",
-      "spread_moves": 1
+      "spread_moves": 2
     },
     {
       "sport": "nfl",
@@ -1157,7 +1287,7 @@
       "spread": -8.5,
       "favorite": "CIN -8.5",
       "underdog": "IND +8.5",
-      "tagged_at": "2026-12-25T21:06:29.710531+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885905+00:00",
       "home_injuries": [
         {
           "player": "Justin Walley",
@@ -1165,13 +1295,6 @@
           "position": "CB",
           "unavailable": true,
           "reported_at": "2026-12-24T18:09Z"
-        },
-        {
-          "player": "Akeem Davis-Gaither",
-          "status": "Injured Reserve",
-          "position": "LB",
-          "unavailable": true,
-          "reported_at": "2026-12-23T00:39Z"
         },
         {
           "player": "CJ Allen",
@@ -1204,6 +1327,20 @@
       ],
       "away_injuries": [
         {
+          "player": "Kyle Dugger",
+          "status": "Injured Reserve",
+          "position": "S",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:03Z"
+        },
+        {
+          "player": "Oren Burks",
+          "status": "Questionable",
+          "position": "LB",
+          "unavailable": false,
+          "reported_at": "2026-12-25T22:55Z"
+        },
+        {
           "player": "Colbie Young",
           "status": "Questionable",
           "position": "WR",
@@ -1225,13 +1362,6 @@
           "reported_at": "2026-12-24T20:07Z"
         },
         {
-          "player": "Kyle Dugger",
-          "status": "Out",
-          "position": "S",
-          "unavailable": true,
-          "reported_at": "2026-12-24T18:14Z"
-        },
-        {
           "player": "Cedric Johnson",
           "status": "Out",
           "position": "DE",
@@ -1244,19 +1374,12 @@
           "position": "LB",
           "unavailable": true,
           "reported_at": "2026-12-22T20:42Z"
-        },
-        {
-          "player": "Oren Burks",
-          "status": "Injured Reserve",
-          "position": "LB",
-          "unavailable": true,
-          "reported_at": "2026-12-20T01:48Z"
         }
       ],
-      "injury_count_home": 6,
-      "injury_count_away": 4,
+      "injury_count_home": 5,
+      "injury_count_away": 3,
       "injury_questionable_home": 0,
-      "injury_questionable_away": 3,
+      "injury_questionable_away": 4,
       "injury_recent_home": 1,
       "injury_recent_away": 1,
       "ref_home_bias": 0.0,
@@ -1345,14 +1468,14 @@
       "spread": -3.5,
       "favorite": "MRSH -3.5",
       "underdog": "CMU +3.5",
-      "tagged_at": "2026-12-25T21:06:29.710534+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885909+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 50,
-        "temp": 50,
-        "windSpeedMph": 5.0,
-        "wind": 5.0,
+        "temperatureF": 41,
+        "temp": 41,
+        "windSpeedMph": 0.0,
+        "wind": 0.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -1452,12 +1575,12 @@
       "spread": -3.5,
       "favorite": "UCF -3.5",
       "underdog": "MINN +3.5",
-      "tagged_at": "2026-12-25T21:06:29.710537+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885912+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 61,
-        "temp": 61,
+        "temperatureF": 51,
+        "temp": 51,
         "windSpeedMph": 0.0,
         "wind": 0.0,
         "rainChancePct": 0
@@ -1559,7 +1682,7 @@
       "spread": -7.0,
       "favorite": "MIN -7.0",
       "underdog": "WSH +7.0",
-      "tagged_at": "2026-12-25T21:06:29.710540+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885916+00:00",
       "home_injuries": [
         {
           "player": "Kyle Van Noy",
@@ -1637,7 +1760,7 @@
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": 17.0,
-      "rest_diff_days": -1,
+      "rest_diff_days": 0,
       "elo_diff": 143.4,
       "home_elo": 1606.2,
       "away_elo": 1462.8,
@@ -1695,7 +1818,7 @@
       "odds": {
         "details": "TB -3",
         "spread": 3.0,
-        "total": 42.5,
+        "total": 41.5,
         "provider": "DraftKings"
       },
       "venue": {
@@ -1719,8 +1842,15 @@
       "spread": -3.0,
       "favorite": "TB -3.0",
       "underdog": "ATL +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710542+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885921+00:00",
       "home_injuries": [
+        {
+          "player": "Billy Bowman Jr.",
+          "status": "Out",
+          "position": "CB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T22:39Z"
+        },
         {
           "player": "Bijan Robinson",
           "status": "Out",
@@ -1736,55 +1866,34 @@
           "reported_at": "2026-12-25T20:38Z"
         },
         {
-          "player": "Kendal Daniels",
-          "status": "Questionable",
-          "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T18:32Z"
-        },
-        {
           "player": "C.J. Henderson",
           "status": "Questionable",
           "position": "CB",
           "unavailable": false,
           "reported_at": "2026-12-24T18:10Z"
-        },
-        {
-          "player": "Cameron Thomas",
-          "status": "Questionable",
-          "position": "DE",
-          "unavailable": false,
-          "reported_at": "2026-12-24T18:09Z"
-        },
-        {
-          "player": "DeMarcco Hellams",
-          "status": "Questionable",
-          "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-23T20:56Z"
         }
       ],
       "away_injuries": [
-        {
-          "player": "Bucky Irving",
-          "status": "Out",
-          "position": "RB",
-          "unavailable": true,
-          "reported_at": "2026-12-25T20:50Z"
-        },
         {
           "player": "Alex Anzalone",
           "status": "Questionable",
           "position": "LB",
           "unavailable": false,
-          "reported_at": "2026-12-24T20:21Z"
+          "reported_at": "2026-12-25T22:53Z"
         },
         {
           "player": "Antoine Winfield Jr.",
-          "status": "Questionable",
+          "status": "Out",
           "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-23T20:48Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T22:51Z"
+        },
+        {
+          "player": "Bucky Irving",
+          "status": "Out",
+          "position": "RB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T20:58Z"
         },
         {
           "player": "Tristan Wirfs",
@@ -1815,12 +1924,12 @@
           "reported_at": "2026-12-22T12:23Z"
         }
       ],
-      "injury_count_home": 2,
-      "injury_count_away": 4,
-      "injury_questionable_home": 4,
-      "injury_questionable_away": 3,
-      "injury_recent_home": 2,
-      "injury_recent_away": 1,
+      "injury_count_home": 3,
+      "injury_count_away": 5,
+      "injury_questionable_home": 1,
+      "injury_questionable_away": 2,
+      "injury_recent_home": 3,
+      "injury_recent_away": 2,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
@@ -1851,10 +1960,10 @@
       "fade_signal": 0,
       "public_home_pct": 50,
       "spread_delta": 0.5,
-      "total_delta": -1.0,
+      "total_delta": -2.0,
       "spread_direction": "stable",
       "total_direction": "down",
-      "spread_moves": 1
+      "spread_moves": 2
     },
     {
       "sport": "nfl",
@@ -1907,54 +2016,40 @@
       "spread": -4.5,
       "favorite": "LAC -4.5",
       "underdog": "MIA +4.5",
-      "tagged_at": "2026-12-25T21:06:29.710545+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885925+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Mostly Cloudy",
         "description": "",
-        "temperatureF": 61,
-        "temp": 61,
-        "windSpeedMph": 16.0,
-        "wind": 16.0,
+        "temperatureF": 56,
+        "temp": 56,
+        "windSpeedMph": 12.0,
+        "wind": 12.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
-        "risk": 1
+        "risk": 0
       },
       "home_injuries": [
         {
           "player": "Jalen Reagor",
-          "status": "Doubtful",
+          "status": "Out",
           "position": "WR",
           "unavailable": true,
-          "reported_at": "2026-12-24T16:07Z"
-        },
-        {
-          "player": "Jaylen Wright",
-          "status": "Questionable",
-          "position": "RB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T15:59Z"
-        },
-        {
-          "player": "Ollie Gordon II",
-          "status": "Questionable",
-          "position": "RB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T15:46Z"
+          "reported_at": "2026-12-25T22:55Z"
         },
         {
           "player": "Jonah Savaiinaea",
-          "status": "Questionable",
+          "status": "Out",
           "position": "G",
-          "unavailable": false,
-          "reported_at": "2026-12-24T00:56Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T21:40Z"
         },
         {
           "player": "Zayne Anderson",
-          "status": "Questionable",
+          "status": "Out",
           "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-23T22:41Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T21:40Z"
         },
         {
           "player": "JuJu Brents",
@@ -1962,13 +2057,6 @@
           "position": "CB",
           "unavailable": false,
           "reported_at": "2026-12-23T22:41Z"
-        },
-        {
-          "player": "Dante Trader Jr.",
-          "status": "Questionable",
-          "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
         },
         {
           "player": "Trey Moore",
@@ -1980,32 +2068,39 @@
       ],
       "away_injuries": [
         {
-          "player": "Isaiah World",
+          "player": "Daiyan Henley",
           "status": "Out",
-          "position": "OT",
+          "position": "LB",
           "unavailable": true,
-          "reported_at": "2026-12-24T01:02Z"
+          "reported_at": "2026-12-25T23:24Z"
         },
         {
           "player": "Kimani Vidal",
           "status": "Questionable",
           "position": "RB",
           "unavailable": false,
-          "reported_at": "2026-12-23T23:12Z"
+          "reported_at": "2026-12-25T22:08Z"
+        },
+        {
+          "player": "David Njoku",
+          "status": "Questionable",
+          "position": "TE",
+          "unavailable": false,
+          "reported_at": "2026-12-25T22:05Z"
         },
         {
           "player": "Tre' Harris",
-          "status": "Questionable",
+          "status": "Out",
           "position": "WR",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:09Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T22:02Z"
         },
         {
-          "player": "Daiyan Henley",
-          "status": "Questionable",
-          "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
+          "player": "Isaiah World",
+          "status": "Out",
+          "position": "OT",
+          "unavailable": true,
+          "reported_at": "2026-12-24T01:02Z"
         },
         {
           "player": "RJ Mickens",
@@ -2015,17 +2110,17 @@
           "reported_at": "2026-12-18T02:15Z"
         }
       ],
-      "injury_count_home": 2,
-      "injury_count_away": 1,
-      "injury_questionable_home": 6,
-      "injury_questionable_away": 4,
-      "injury_recent_home": 1,
-      "injury_recent_away": 1,
+      "injury_count_home": 4,
+      "injury_count_away": 3,
+      "injury_questionable_home": 1,
+      "injury_questionable_away": 3,
+      "injury_recent_home": 3,
+      "injury_recent_away": 2,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": -2.0,
-      "rest_diff_days": -2,
+      "rest_diff_days": -3,
       "elo_diff": -63.2,
       "home_elo": 1391.6,
       "away_elo": 1454.8,
@@ -2107,28 +2202,21 @@
       "spread": -6.5,
       "favorite": "NO -6.5",
       "underdog": "ARI +6.5",
-      "tagged_at": "2026-12-25T21:06:29.710548+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885929+00:00",
       "home_injuries": [
         {
-          "player": "Christian Braswell",
-          "status": "Questionable",
+          "player": "Martin Emerson Jr.",
+          "status": "Out",
           "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T19:56Z"
-        },
-        {
-          "player": "Pete Werner",
-          "status": "Questionable",
-          "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T00:33Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:32Z"
         },
         {
           "player": "Anfernee Jennings",
-          "status": "Questionable",
+          "status": "Out",
           "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:29Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T22:21Z"
         },
         {
           "player": "Barion Brown",
@@ -2136,13 +2224,6 @@
           "position": "WR",
           "unavailable": true,
           "reported_at": "2026-12-23T00:52Z"
-        },
-        {
-          "player": "Martin Emerson Jr.",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
         },
         {
           "player": "Tyler Shough",
@@ -2166,13 +2247,6 @@
           "position": "QB",
           "unavailable": true,
           "reported_at": "2026-12-25T19:22Z"
-        },
-        {
-          "player": "Jeremiyah Love",
-          "status": "Questionable",
-          "position": "RB",
-          "unavailable": false,
-          "reported_at": "2026-12-25T19:11Z"
         },
         {
           "player": "Jayden Williams",
@@ -2203,13 +2277,6 @@
           "reported_at": "2026-12-24T00:10Z"
         },
         {
-          "player": "Cody Simon",
-          "status": "Questionable",
-          "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T00:10Z"
-        },
-        {
           "player": "Andrew Wingard",
           "status": "Injured Reserve",
           "position": "S",
@@ -2231,12 +2298,12 @@
           "reported_at": "2026-12-22T12:23Z"
         }
       ],
-      "injury_count_home": 2,
+      "injury_count_home": 4,
       "injury_count_away": 7,
-      "injury_questionable_home": 4,
-      "injury_questionable_away": 4,
-      "injury_recent_home": 0,
-      "injury_recent_away": 5,
+      "injury_questionable_home": 0,
+      "injury_questionable_away": 2,
+      "injury_recent_home": 2,
+      "injury_recent_away": 2,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
@@ -2323,40 +2390,40 @@
       "spread": -3.0,
       "favorite": "NYJ -3.0",
       "underdog": "NE +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710551+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885932+00:00",
       "weather": {
-        "summary": "Partly Sunny",
+        "summary": "Partly Cloudy",
         "description": "",
-        "temperatureF": 36,
-        "temp": 36,
-        "windSpeedMph": 16.0,
-        "wind": 16.0,
+        "temperatureF": 37,
+        "temp": 37,
+        "windSpeedMph": 14.0,
+        "wind": 14.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
-        "risk": 1
+        "risk": 0
       },
       "home_injuries": [
         {
-          "player": "Dylan Parham",
+          "player": "David Bailey",
           "status": "Questionable",
-          "position": "G",
+          "position": "LB",
           "unavailable": false,
-          "reported_at": "2026-12-24T16:23Z"
+          "reported_at": "2026-12-25T23:13Z"
         },
         {
           "player": "Jeremy Ruckert",
           "status": "Questionable",
           "position": "TE",
           "unavailable": false,
-          "reported_at": "2026-12-24T16:11Z"
+          "reported_at": "2026-12-25T23:07Z"
         },
         {
-          "player": "David Bailey",
+          "player": "Dylan Parham",
           "status": "Questionable",
-          "position": "LB",
+          "position": "G",
           "unavailable": false,
-          "reported_at": "2026-12-24T15:57Z"
+          "reported_at": "2026-12-24T16:23Z"
         },
         {
           "player": "Tyler Baron",
@@ -2368,46 +2435,39 @@
       ],
       "away_injuries": [
         {
-          "player": "Drake Maye",
+          "player": "Reggie Gilliam",
           "status": "Out",
-          "position": "QB",
+          "position": "FB",
           "unavailable": true,
-          "reported_at": "2026-12-25T17:22Z"
-        },
-        {
-          "player": "Tommy DeVito",
-          "status": "Questionable",
-          "position": "QB",
-          "unavailable": false,
-          "reported_at": "2026-12-25T17:20Z"
-        },
-        {
-          "player": "Rhamondre Stevenson",
-          "status": "Questionable",
-          "position": "RB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T21:23Z"
+          "reported_at": "2026-12-25T22:32Z"
         },
         {
           "player": "TreVeyon Henderson",
           "status": "Injured Reserve",
           "position": "RB",
           "unavailable": true,
-          "reported_at": "2026-12-24T18:55Z"
+          "reported_at": "2026-12-25T21:46Z"
         },
         {
-          "player": "Morgan Moses",
+          "player": "Tommy DeVito",
           "status": "Questionable",
-          "position": "OT",
+          "position": "QB",
           "unavailable": false,
-          "reported_at": "2026-12-23T21:22Z"
+          "reported_at": "2026-12-25T21:27Z"
         },
         {
-          "player": "Reggie Gilliam",
-          "status": "Doubtful",
-          "position": "FB",
+          "player": "Rhamondre Stevenson",
+          "status": "Questionable",
+          "position": "RB",
+          "unavailable": false,
+          "reported_at": "2026-12-25T21:19Z"
+        },
+        {
+          "player": "Drake Maye",
+          "status": "Out",
+          "position": "QB",
           "unavailable": true,
-          "reported_at": "2026-12-23T20:28Z"
+          "reported_at": "2026-12-25T17:22Z"
         },
         {
           "player": "Caleb Lomu",
@@ -2420,14 +2480,14 @@
       "injury_count_home": 1,
       "injury_count_away": 4,
       "injury_questionable_home": 3,
-      "injury_questionable_away": 3,
+      "injury_questionable_away": 2,
       "injury_recent_home": 0,
-      "injury_recent_away": 2,
+      "injury_recent_away": 3,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": -15.8,
-      "rest_diff_days": 2,
+      "rest_diff_days": 1,
       "elo_diff": -176.5,
       "home_elo": 1363.3,
       "away_elo": 1539.8,
@@ -2483,8 +2543,8 @@
       "away_score": null,
       "total_points": 0,
       "odds": {
-        "details": "CAR -3",
-        "spread": 3.0,
+        "details": "CAR -2.5",
+        "spread": 2.5,
         "total": 42.5,
         "provider": "DraftKings"
       },
@@ -2504,23 +2564,23 @@
       "dog_team": "Pittsburgh Steelers",
       "fav_abbr": "CAR",
       "dog_abbr": "PIT",
-      "fav_spread": -3.0,
-      "dog_spread": 3.0,
-      "spread": -3.0,
-      "favorite": "CAR -3.0",
-      "underdog": "PIT +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710553+00:00",
+      "fav_spread": -2.5,
+      "dog_spread": 2.5,
+      "spread": -2.5,
+      "favorite": "CAR -2.5",
+      "underdog": "PIT +2.5",
+      "tagged_at": "2026-12-26T03:08:30.885935+00:00",
       "weather": {
-        "summary": "Mostly Sunny",
+        "summary": "Clear",
         "description": "",
         "temperatureF": 32,
         "temp": 32,
-        "windSpeedMph": 18.0,
-        "wind": 18.0,
-        "rainChancePct": 8
+        "windSpeedMph": 13.0,
+        "wind": 13.0,
+        "rainChancePct": 0
       },
       "weatherRisk": {
-        "risk": 1
+        "risk": 0
       },
       "home_injuries": [
         {
@@ -2528,7 +2588,21 @@
           "status": "Questionable",
           "position": "TE",
           "unavailable": false,
-          "reported_at": "2026-12-24T20:47Z"
+          "reported_at": "2026-12-25T22:14Z"
+        },
+        {
+          "player": "Chris Boswell",
+          "status": "Questionable",
+          "position": "PK",
+          "unavailable": false,
+          "reported_at": "2026-12-25T22:13Z"
+        },
+        {
+          "player": "Sean Murphy-Bunting",
+          "status": "Out",
+          "position": "CB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T21:57Z"
         },
         {
           "player": "Mason McCormick",
@@ -2559,13 +2633,6 @@
           "reported_at": "2026-12-23T16:02Z"
         },
         {
-          "player": "Sean Murphy-Bunting",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
-        },
-        {
           "player": "Donte Kent",
           "status": "Out",
           "position": "CB",
@@ -2576,38 +2643,24 @@
       "away_injuries": [
         {
           "player": "Darren Waller",
-          "status": "Questionable",
+          "status": "Doubtful",
           "position": "TE",
-          "unavailable": false,
-          "reported_at": "2026-12-24T20:18Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:12Z"
+        },
+        {
+          "player": "Patrick Jones II",
+          "status": "Out",
+          "position": "LB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:04Z"
         },
         {
           "player": "Jalen Coker",
           "status": "Questionable",
           "position": "WR",
           "unavailable": false,
-          "reported_at": "2026-12-24T20:04Z"
-        },
-        {
-          "player": "Damien Lewis",
-          "status": "Questionable",
-          "position": "G",
-          "unavailable": false,
-          "reported_at": "2026-12-23T20:37Z"
-        },
-        {
-          "player": "Devin Lloyd",
-          "status": "Doubtful",
-          "position": "LB",
-          "unavailable": true,
-          "reported_at": "2026-12-22T12:23Z"
-        },
-        {
-          "player": "Patrick Jones II",
-          "status": "Questionable",
-          "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
+          "reported_at": "2026-12-25T20:53Z"
         },
         {
           "player": "Ikem Ekwonu",
@@ -2638,12 +2691,12 @@
           "reported_at": "2026-12-17T17:28Z"
         }
       ],
-      "injury_count_home": 4,
-      "injury_count_away": 5,
+      "injury_count_home": 5,
+      "injury_count_away": 6,
       "injury_questionable_home": 3,
-      "injury_questionable_away": 4,
+      "injury_questionable_away": 1,
       "injury_recent_home": 1,
-      "injury_recent_away": 0,
+      "injury_recent_away": 2,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
@@ -2673,11 +2726,11 @@
       "public_side": "",
       "fade_signal": 0,
       "public_home_pct": 50,
-      "spread_delta": -1.5,
+      "spread_delta": -1.0,
       "total_delta": -1.0,
       "spread_direction": "toward_favorite",
       "total_direction": "down",
-      "spread_moves": 8
+      "spread_moves": 9
     },
     {
       "sport": "nfl",
@@ -2730,18 +2783,18 @@
       "spread": -3.0,
       "favorite": "BAL -3.0",
       "underdog": "CLE +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710556+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885939+00:00",
       "weather": {
-        "summary": "Mostly Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 40,
-        "temp": 40,
-        "windSpeedMph": 16.0,
-        "wind": 16.0,
+        "temperatureF": 34,
+        "temp": 34,
+        "windSpeedMph": 8.0,
+        "wind": 8.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
-        "risk": 1
+        "risk": 0
       },
       "home_injuries": [
         {
@@ -2930,42 +2983,28 @@
       "spread": -3.0,
       "favorite": "LV -3.0",
       "underdog": "TEN +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710559+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885942+00:00",
       "home_injuries": [
-        {
-          "player": "Jeremy Chinn",
-          "status": "Questionable",
-          "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-24T22:21Z"
-        },
         {
           "player": "Maxx Crosby",
           "status": "Questionable",
           "position": "DE",
           "unavailable": false,
-          "reported_at": "2026-12-24T22:17Z"
-        },
-        {
-          "player": "Adam Butler",
-          "status": "Questionable",
-          "position": "DT",
-          "unavailable": false,
-          "reported_at": "2026-12-24T21:53Z"
-        },
-        {
-          "player": "Folorunso Fatukasi",
-          "status": "Questionable",
-          "position": "DT",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:24Z"
+          "reported_at": "2026-12-26T01:20Z"
         },
         {
           "player": "Michael Mayer",
-          "status": "Questionable",
+          "status": "Out",
           "position": "TE",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:00Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:44Z"
+        },
+        {
+          "player": "Jeremy Chinn",
+          "status": "Out",
+          "position": "S",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:41Z"
         }
       ],
       "away_injuries": [
@@ -2974,7 +3013,14 @@
           "status": "Out",
           "position": "DE",
           "unavailable": true,
-          "reported_at": "2026-12-25T20:07Z"
+          "reported_at": "2026-12-25T22:18Z"
+        },
+        {
+          "player": "Truman Jones",
+          "status": "Out",
+          "position": "DE",
+          "unavailable": true,
+          "reported_at": "2026-12-25T22:00Z"
         },
         {
           "player": "Carnell Tate",
@@ -2998,13 +3044,6 @@
           "reported_at": "2026-12-23T17:41Z"
         },
         {
-          "player": "Truman Jones",
-          "status": "Questionable",
-          "position": "DE",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
-        },
-        {
           "player": "Tommy Townsend",
           "status": "Injured Reserve",
           "position": "P",
@@ -3019,17 +3058,17 @@
           "reported_at": "2026-12-20T02:17Z"
         }
       ],
-      "injury_count_home": 0,
-      "injury_count_away": 6,
-      "injury_questionable_home": 5,
-      "injury_questionable_away": 1,
-      "injury_recent_home": 0,
+      "injury_count_home": 2,
+      "injury_count_away": 7,
+      "injury_questionable_home": 1,
+      "injury_questionable_away": 0,
+      "injury_recent_home": 2,
       "injury_recent_away": 3,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": 4.0,
-      "rest_diff_days": -1,
+      "rest_diff_days": 0,
       "elo_diff": 57.3,
       "home_elo": 1371.1,
       "away_elo": 1313.8,
@@ -3085,9 +3124,9 @@
       "away_score": null,
       "total_points": 0,
       "odds": {
-        "details": "SF -3",
-        "spread": 3.0,
-        "total": 47.5,
+        "details": "SF -2.5",
+        "spread": 2.5,
+        "total": 46.5,
         "provider": "DraftKings"
       },
       "venue": {
@@ -3106,17 +3145,17 @@
       "dog_team": "Kansas City Chiefs",
       "fav_abbr": "SF",
       "dog_abbr": "KC",
-      "fav_spread": -3.0,
-      "dog_spread": 3.0,
-      "spread": -3.0,
-      "favorite": "SF -3.0",
-      "underdog": "KC +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710562+00:00",
+      "fav_spread": -2.5,
+      "dog_spread": 2.5,
+      "spread": -2.5,
+      "favorite": "SF -2.5",
+      "underdog": "KC +2.5",
+      "tagged_at": "2026-12-26T03:08:30.885946+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Mostly Cloudy",
         "description": "",
-        "temperatureF": 44,
-        "temp": 44,
+        "temperatureF": 40,
+        "temp": 40,
         "windSpeedMph": 10.0,
         "wind": 10.0,
         "rainChancePct": 0
@@ -3126,11 +3165,18 @@
       },
       "home_injuries": [
         {
-          "player": "L'Jarius Sneed",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:16Z"
+          "player": "Felix Anudike-Uzomah",
+          "status": "Out",
+          "position": "DE",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:26Z"
+        },
+        {
+          "player": "Omarr Norman-Lott",
+          "status": "Out",
+          "position": "DT",
+          "unavailable": true,
+          "reported_at": "2026-12-25T22:07Z"
         },
         {
           "player": "Creed Humphrey",
@@ -3138,20 +3184,6 @@
           "position": "C",
           "unavailable": false,
           "reported_at": "2026-12-23T18:03Z"
-        },
-        {
-          "player": "Felix Anudike-Uzomah",
-          "status": "Doubtful",
-          "position": "DE",
-          "unavailable": true,
-          "reported_at": "2026-12-22T04:44Z"
-        },
-        {
-          "player": "Omarr Norman-Lott",
-          "status": "Questionable",
-          "position": "DT",
-          "unavailable": false,
-          "reported_at": "2026-12-22T00:22Z"
         },
         {
           "player": "Melvin Smith Jr.",
@@ -3163,39 +3195,39 @@
       ],
       "away_injuries": [
         {
-          "player": "Deebo Samuel Sr.",
-          "status": "Questionable",
-          "position": "WR",
-          "unavailable": false,
-          "reported_at": "2026-12-24T21:23Z"
+          "player": "Deommodore Lenoir",
+          "status": "Out",
+          "position": "CB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:20Z"
         },
         {
-          "player": "Mike Evans",
+          "player": "Dre Greenlaw",
           "status": "Questionable",
-          "position": "WR",
+          "position": "LB",
           "unavailable": false,
-          "reported_at": "2026-12-24T21:19Z"
+          "reported_at": "2026-12-25T23:18Z"
         },
         {
           "player": "Dominick Puni",
-          "status": "Questionable",
+          "status": "Out",
           "position": "G",
-          "unavailable": false,
-          "reported_at": "2026-12-24T02:27Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T21:57Z"
         },
         {
-          "player": "Upton Stout",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T02:27Z"
+          "player": "Deebo Samuel Sr.",
+          "status": "Out",
+          "position": "WR",
+          "unavailable": true,
+          "reported_at": "2026-12-25T21:18Z"
         },
         {
-          "player": "Siran Neal",
-          "status": "Questionable",
-          "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-24T02:26Z"
+          "player": "Mike Evans",
+          "status": "Out",
+          "position": "WR",
+          "unavailable": true,
+          "reported_at": "2026-12-25T21:15Z"
         },
         {
           "player": "Isaac Guerendo",
@@ -3210,21 +3242,14 @@
           "position": "WR",
           "unavailable": true,
           "reported_at": "2026-12-23T19:57Z"
-        },
-        {
-          "player": "Deommodore Lenoir",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
         }
       ],
-      "injury_count_home": 2,
-      "injury_count_away": 2,
-      "injury_questionable_home": 3,
-      "injury_questionable_away": 6,
-      "injury_recent_home": 0,
-      "injury_recent_away": 1,
+      "injury_count_home": 3,
+      "injury_count_away": 6,
+      "injury_questionable_home": 1,
+      "injury_questionable_away": 1,
+      "injury_recent_home": 2,
+      "injury_recent_away": 4,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
@@ -3254,11 +3279,11 @@
       "public_side": "",
       "fade_signal": 0,
       "public_home_pct": 50,
-      "spread_delta": -0.5,
-      "total_delta": -1.0,
+      "spread_delta": 0,
+      "total_delta": -2.0,
       "spread_direction": "stable",
       "total_direction": "down",
-      "spread_moves": 5
+      "spread_moves": 6
     },
     {
       "sport": "nfl",
@@ -3311,14 +3336,21 @@
       "spread": -3.5,
       "favorite": "JAX -3.5",
       "underdog": "DAL +3.5",
-      "tagged_at": "2026-12-25T21:06:29.710564+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885949+00:00",
       "home_injuries": [
+        {
+          "player": "Camden Brown",
+          "status": "Out",
+          "position": "WR",
+          "unavailable": true,
+          "reported_at": "2026-12-26T02:15Z"
+        },
         {
           "player": "Tyler Goodson",
           "status": "Injured Reserve",
           "position": "RB",
           "unavailable": true,
-          "reported_at": "2026-12-24T22:33Z"
+          "reported_at": "2026-12-26T00:32Z"
         },
         {
           "player": "Otito Ogbonnia",
@@ -3326,20 +3358,6 @@
           "position": "DT",
           "unavailable": false,
           "reported_at": "2026-12-23T23:19Z"
-        },
-        {
-          "player": "Camden Brown",
-          "status": "Questionable",
-          "position": "WR",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:19Z"
-        },
-        {
-          "player": "Shavon Revel Jr.",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-23T19:26Z"
         },
         {
           "player": "DaRon Bland",
@@ -3356,13 +3374,6 @@
           "reported_at": "2026-12-23T18:10Z"
         },
         {
-          "player": "Cobie Durant",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-20T23:55Z"
-        },
-        {
           "player": "T.J. Bass",
           "status": "Injured Reserve",
           "position": "G",
@@ -3372,18 +3383,18 @@
       ],
       "away_injuries": [
         {
-          "player": "Bhayshul Tuten",
-          "status": "Questionable",
+          "player": "LeQuint Allen Jr.",
+          "status": "Out",
           "position": "RB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T21:37Z"
+          "unavailable": true,
+          "reported_at": "2026-12-26T01:29Z"
         },
         {
           "player": "Travis Hunter",
           "status": "Questionable",
           "position": "WR",
           "unavailable": false,
-          "reported_at": "2026-12-24T17:35Z"
+          "reported_at": "2026-12-26T00:25Z"
         },
         {
           "player": "Zach Durfee",
@@ -3393,39 +3404,11 @@
           "reported_at": "2026-12-24T00:43Z"
         },
         {
-          "player": "LeQuint Allen Jr.",
-          "status": "Questionable",
-          "position": "RB",
-          "unavailable": false,
-          "reported_at": "2026-12-23T22:19Z"
-        },
-        {
-          "player": "Quinn Ewers",
-          "status": "Questionable",
-          "position": "QB",
-          "unavailable": false,
-          "reported_at": "2026-12-23T21:29Z"
-        },
-        {
-          "player": "Antonio Johnson",
-          "status": "Questionable",
-          "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-23T21:18Z"
-        },
-        {
           "player": "Cole Van Lanen",
           "status": "Injured Reserve",
           "position": "OT",
           "unavailable": true,
           "reported_at": "2026-12-22T21:17Z"
-        },
-        {
-          "player": "Jalen McLeod",
-          "status": "Questionable",
-          "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
         },
         {
           "player": "Daniel Faalele",
@@ -3435,17 +3418,17 @@
           "reported_at": "2026-12-20T20:46Z"
         }
       ],
-      "injury_count_home": 4,
-      "injury_count_away": 2,
-      "injury_questionable_home": 4,
-      "injury_questionable_away": 7,
-      "injury_recent_home": 1,
+      "injury_count_home": 5,
+      "injury_count_away": 3,
+      "injury_questionable_home": 1,
+      "injury_questionable_away": 2,
+      "injury_recent_home": 2,
       "injury_recent_away": 1,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": -6.0,
-      "rest_diff_days": -1,
+      "rest_diff_days": 0,
       "elo_diff": -82.7,
       "home_elo": 1471.4,
       "away_elo": 1554.1,
@@ -3527,18 +3510,18 @@
       "spread": -1.5,
       "favorite": "VT -1.5",
       "underdog": "ARMY +1.5",
-      "tagged_at": "2026-12-25T21:06:29.710567+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885953+00:00",
       "weather": {
-        "summary": "Mostly Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 39,
-        "temp": 39,
-        "windSpeedMph": 15.0,
-        "wind": 15.0,
+        "temperatureF": 34,
+        "temp": 34,
+        "windSpeedMph": 9.0,
+        "wind": 9.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
-        "risk": 1
+        "risk": 0
       },
       "home_injuries": [],
       "away_injuries": [],
@@ -3634,14 +3617,14 @@
       "spread": -5.5,
       "favorite": "ARIZ -5.5",
       "underdog": "DUKE +5.5",
-      "tagged_at": "2026-12-25T21:06:29.710570+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885956+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 64,
-        "temp": 64,
-        "windSpeedMph": 10.0,
-        "wind": 10.0,
+        "temperatureF": 60,
+        "temp": 60,
+        "windSpeedMph": 5.0,
+        "wind": 5.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -3741,28 +3724,28 @@
       "spread": -6.0,
       "favorite": "DET -6.0",
       "underdog": "NYG +6.0",
-      "tagged_at": "2026-12-25T21:06:29.710573+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885959+00:00",
       "home_injuries": [
-        {
-          "player": "Devin Cochran",
-          "status": "Questionable",
-          "position": "OT",
-          "unavailable": false,
-          "reported_at": "2026-12-25T15:09Z"
-        },
         {
           "player": "Isiah Pacheco",
           "status": "Questionable",
           "position": "RB",
           "unavailable": false,
-          "reported_at": "2026-12-24T22:00Z"
+          "reported_at": "2026-12-25T23:24Z"
         },
         {
           "player": "Amon-Ra St. Brown",
           "status": "Questionable",
           "position": "WR",
           "unavailable": false,
-          "reported_at": "2026-12-24T21:43Z"
+          "reported_at": "2026-12-25T21:27Z"
+        },
+        {
+          "player": "Devin Cochran",
+          "status": "Questionable",
+          "position": "OT",
+          "unavailable": false,
+          "reported_at": "2026-12-25T15:09Z"
         },
         {
           "player": "Cade Mays",
@@ -3823,6 +3806,13 @@
       ],
       "away_injuries": [
         {
+          "player": "Darnell Mooney",
+          "status": "Questionable",
+          "position": "WR",
+          "unavailable": false,
+          "reported_at": "2026-12-25T23:18Z"
+        },
+        {
           "player": "Kayvon Thibodeaux",
           "status": "Questionable",
           "position": "LB",
@@ -3835,13 +3825,6 @@
           "position": "TE",
           "unavailable": false,
           "reported_at": "2026-12-24T21:59Z"
-        },
-        {
-          "player": "Darnell Mooney",
-          "status": "Questionable",
-          "position": "WR",
-          "unavailable": false,
-          "reported_at": "2026-12-24T21:28Z"
         },
         {
           "player": "Jaxson Dart",
@@ -3876,13 +3859,13 @@
       "injury_count_away": 1,
       "injury_questionable_home": 5,
       "injury_questionable_away": 6,
-      "injury_recent_home": 1,
+      "injury_recent_home": 0,
       "injury_recent_away": 0,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": 10.0,
-      "rest_diff_days": -1,
+      "rest_diff_days": 0,
       "elo_diff": 204.6,
       "home_elo": 1633.9,
       "away_elo": 1429.3,
@@ -3964,14 +3947,14 @@
       "spread": -15.5,
       "favorite": "SC -15.5",
       "underdog": "ECU +15.5",
-      "tagged_at": "2026-12-25T21:06:29.710576+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885963+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 47,
-        "temp": 47,
-        "windSpeedMph": 5.0,
-        "wind": 5.0,
+        "temperatureF": 34,
+        "temp": 34,
+        "windSpeedMph": 0.0,
+        "wind": 0.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -4071,15 +4054,15 @@
       "spread": -2.5,
       "favorite": "CLEM -2.5",
       "underdog": "OKST +2.5",
-      "tagged_at": "2026-12-25T21:06:29.710579+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885966+00:00",
       "weather": {
-        "summary": "Partly Sunny",
+        "summary": "Partly Cloudy",
         "description": "",
-        "temperatureF": 49,
-        "temp": 49,
-        "windSpeedMph": 10.0,
-        "wind": 10.0,
-        "rainChancePct": 1
+        "temperatureF": 41,
+        "temp": 41,
+        "windSpeedMph": 5.0,
+        "wind": 5.0,
+        "rainChancePct": 0
       },
       "weatherRisk": {
         "risk": 0
@@ -4178,7 +4161,7 @@
       "spread": -3.0,
       "favorite": "ORE -3.0",
       "underdog": "HOU +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710582+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885969+00:00",
       "home_injuries": [],
       "away_injuries": [],
       "injury_count_home": 0,
@@ -4273,14 +4256,14 @@
       "spread": -7.5,
       "favorite": "AUB -7.5",
       "underdog": "LOU +7.5",
-      "tagged_at": "2026-12-25T21:06:29.710586+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885973+00:00",
       "weather": {
-        "summary": "Partly Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 48,
-        "temp": 48,
-        "windSpeedMph": 12.0,
-        "wind": 12.0,
+        "temperatureF": 37,
+        "temp": 37,
+        "windSpeedMph": 6.0,
+        "wind": 6.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -4380,14 +4363,14 @@
       "spread": -3.0,
       "favorite": "UK -3.0",
       "underdog": "PSU +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710589+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885976+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 45,
-        "temp": 45,
-        "windSpeedMph": 10.0,
-        "wind": 10.0,
+        "temperatureF": 37,
+        "temp": 37,
+        "windSpeedMph": 5.0,
+        "wind": 5.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -4487,7 +4470,7 @@
       "spread": -1.5,
       "favorite": "MIA -1.5",
       "underdog": "UTAH +1.5",
-      "tagged_at": "2026-12-25T21:06:29.710592+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885979+00:00",
       "home_injuries": [],
       "away_injuries": [],
       "injury_count_home": 0,
@@ -4500,7 +4483,7 @@
       "ref_over_bias": 0.0,
       "ref_consistency": 11.0,
       "h2h_margin_avg": 0.0,
-      "rest_diff_days": 9,
+      "rest_diff_days": 8,
       "elo_diff": 11.5,
       "home_elo": 1720.2,
       "away_elo": 1708.7,
@@ -4582,14 +4565,14 @@
       "spread": -3.0,
       "favorite": "FLA -3.0",
       "underdog": "NEB +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710594+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885983+00:00",
       "weather": {
-        "summary": "Mostly Cloudy",
+        "summary": "Partly Cloudy",
         "description": "",
-        "temperatureF": 50,
-        "temp": 50,
-        "windSpeedMph": 9.0,
-        "wind": 9.0,
+        "temperatureF": 42,
+        "temp": 42,
+        "windSpeedMph": 5.0,
+        "wind": 5.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -4689,12 +4672,12 @@
       "spread": -4.5,
       "favorite": "UCLA -4.5",
       "underdog": "SMU +4.5",
-      "tagged_at": "2026-12-25T21:06:29.710597+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885986+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 51,
-        "temp": 51,
+        "temperatureF": 42,
+        "temp": 42,
         "windSpeedMph": 1.0,
         "wind": 1.0,
         "rainChancePct": 0
@@ -4796,7 +4779,7 @@
       "spread": -1.5,
       "favorite": "USC -1.5",
       "underdog": "MISS +1.5",
-      "tagged_at": "2026-12-25T21:06:29.710600+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885989+00:00",
       "home_injuries": [],
       "away_injuries": [],
       "injury_count_home": 0,
@@ -4891,7 +4874,7 @@
       "spread": -3.0,
       "favorite": "MIZ -3.0",
       "underdog": "BAY +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710602+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885992+00:00",
       "home_injuries": [],
       "away_injuries": [],
       "injury_count_home": 0,
@@ -4986,20 +4969,34 @@
       "spread": -7.0,
       "favorite": "CIN -7.0",
       "underdog": "BAL +7.0",
-      "tagged_at": "2026-12-25T21:06:29.710605+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885996+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 37,
-        "temp": 37,
-        "windSpeedMph": 14.0,
-        "wind": 14.0,
+        "temperatureF": 34,
+        "temp": 34,
+        "windSpeedMph": 9.0,
+        "wind": 9.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
         "risk": 0
       },
       "home_injuries": [
+        {
+          "player": "Kyle Dugger",
+          "status": "Injured Reserve",
+          "position": "S",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:03Z"
+        },
+        {
+          "player": "Oren Burks",
+          "status": "Questionable",
+          "position": "LB",
+          "unavailable": false,
+          "reported_at": "2026-12-25T22:55Z"
+        },
         {
           "player": "Colbie Young",
           "status": "Questionable",
@@ -5022,13 +5019,6 @@
           "reported_at": "2026-12-24T20:07Z"
         },
         {
-          "player": "Kyle Dugger",
-          "status": "Out",
-          "position": "S",
-          "unavailable": true,
-          "reported_at": "2026-12-24T18:14Z"
-        },
-        {
           "player": "Cedric Johnson",
           "status": "Out",
           "position": "DE",
@@ -5041,13 +5031,6 @@
           "position": "LB",
           "unavailable": true,
           "reported_at": "2026-12-22T20:42Z"
-        },
-        {
-          "player": "Oren Burks",
-          "status": "Injured Reserve",
-          "position": "LB",
-          "unavailable": true,
-          "reported_at": "2026-12-20T01:48Z"
         }
       ],
       "away_injuries": [
@@ -5115,9 +5098,9 @@
           "reported_at": "2026-12-21T19:22Z"
         }
       ],
-      "injury_count_home": 4,
+      "injury_count_home": 3,
       "injury_count_away": 5,
-      "injury_questionable_home": 3,
+      "injury_questionable_home": 4,
       "injury_questionable_away": 4,
       "injury_recent_home": 1,
       "injury_recent_away": 2,
@@ -5207,7 +5190,7 @@
       "spread": -10.0,
       "favorite": "ND -10.0",
       "underdog": "IOWA +10.0",
-      "tagged_at": "2026-12-25T21:06:29.710608+00:00",
+      "tagged_at": "2026-12-26T03:08:30.885999+00:00",
       "home_injuries": [],
       "away_injuries": [],
       "injury_count_home": 0,
@@ -5302,7 +5285,7 @@
       "spread": -17.5,
       "favorite": "UGA -17.5",
       "underdog": "BYU +17.5",
-      "tagged_at": "2026-12-25T21:06:29.710611+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886034+00:00",
       "home_injuries": [],
       "away_injuries": [],
       "injury_count_home": 0,
@@ -5315,7 +5298,7 @@
       "ref_over_bias": 0.0,
       "ref_consistency": 11.0,
       "h2h_margin_avg": 0.0,
-      "rest_diff_days": 8,
+      "rest_diff_days": 7,
       "elo_diff": 127.5,
       "home_elo": 1850.7,
       "away_elo": 1723.2,
@@ -5397,15 +5380,15 @@
       "spread": -3.0,
       "favorite": "TEX -3.0",
       "underdog": "WAKE +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710614+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886041+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Mostly Clear",
         "description": "",
-        "temperatureF": 66,
-        "temp": 66,
+        "temperatureF": 56,
+        "temp": 56,
         "windSpeedMph": 5.0,
         "wind": 5.0,
-        "rainChancePct": 1
+        "rainChancePct": 0
       },
       "weatherRisk": {
         "risk": 0
@@ -5504,15 +5487,15 @@
       "spread": -3.0,
       "favorite": "OU -3.0",
       "underdog": "WIS +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710617+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886046+00:00",
       "weather": {
-        "summary": "Partly Sunny",
+        "summary": "Partly Cloudy",
         "description": "",
-        "temperatureF": 49,
-        "temp": 49,
-        "windSpeedMph": 10.0,
-        "wind": 10.0,
-        "rainChancePct": 1
+        "temperatureF": 41,
+        "temp": 41,
+        "windSpeedMph": 5.0,
+        "wind": 5.0,
+        "rainChancePct": 0
       },
       "weatherRisk": {
         "risk": 0
@@ -5611,12 +5594,12 @@
       "spread": -8.5,
       "favorite": "MEM -8.5",
       "underdog": "LT +8.5",
-      "tagged_at": "2026-12-25T21:06:29.710619+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886049+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 59,
-        "temp": 59,
+        "temperatureF": 52,
+        "temp": 52,
         "windSpeedMph": 15.0,
         "wind": 15.0,
         "rainChancePct": 0
@@ -5718,14 +5701,14 @@
       "spread": -7.5,
       "favorite": "JAX -7.5",
       "underdog": "WSH +7.5",
-      "tagged_at": "2026-12-25T21:06:29.710624+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886053+00:00",
       "weather": {
-        "summary": "Partly Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 48,
-        "temp": 48,
-        "windSpeedMph": 12.0,
-        "wind": 12.0,
+        "temperatureF": 37,
+        "temp": 37,
+        "windSpeedMph": 6.0,
+        "wind": 6.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -5733,18 +5716,18 @@
       },
       "home_injuries": [
         {
-          "player": "Bhayshul Tuten",
-          "status": "Questionable",
+          "player": "LeQuint Allen Jr.",
+          "status": "Out",
           "position": "RB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T21:37Z"
+          "unavailable": true,
+          "reported_at": "2026-12-26T01:29Z"
         },
         {
           "player": "Travis Hunter",
           "status": "Questionable",
           "position": "WR",
           "unavailable": false,
-          "reported_at": "2026-12-24T17:35Z"
+          "reported_at": "2026-12-26T00:25Z"
         },
         {
           "player": "Zach Durfee",
@@ -5754,39 +5737,11 @@
           "reported_at": "2026-12-24T00:43Z"
         },
         {
-          "player": "LeQuint Allen Jr.",
-          "status": "Questionable",
-          "position": "RB",
-          "unavailable": false,
-          "reported_at": "2026-12-23T22:19Z"
-        },
-        {
-          "player": "Quinn Ewers",
-          "status": "Questionable",
-          "position": "QB",
-          "unavailable": false,
-          "reported_at": "2026-12-23T21:29Z"
-        },
-        {
-          "player": "Antonio Johnson",
-          "status": "Questionable",
-          "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-23T21:18Z"
-        },
-        {
           "player": "Cole Van Lanen",
           "status": "Injured Reserve",
           "position": "OT",
           "unavailable": true,
           "reported_at": "2026-12-22T21:17Z"
-        },
-        {
-          "player": "Jalen McLeod",
-          "status": "Questionable",
-          "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
         },
         {
           "player": "Daniel Faalele",
@@ -5833,9 +5788,9 @@
           "reported_at": "2026-12-21T22:03Z"
         }
       ],
-      "injury_count_home": 2,
+      "injury_count_home": 3,
       "injury_count_away": 4,
-      "injury_questionable_home": 7,
+      "injury_questionable_home": 2,
       "injury_questionable_away": 1,
       "injury_recent_home": 1,
       "injury_recent_away": 3,
@@ -5925,14 +5880,14 @@
       "spread": -10.0,
       "favorite": "NDSU -10.0",
       "underdog": "OHIO +10.0",
-      "tagged_at": "2026-12-25T21:06:29.710628+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886058+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 67,
-        "temp": 67,
-        "windSpeedMph": 1.0,
-        "wind": 1.0,
+        "temperatureF": 48,
+        "temp": 48,
+        "windSpeedMph": 3.0,
+        "wind": 3.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -6032,12 +5987,12 @@
       "spread": -7.0,
       "favorite": "LSU -7.0",
       "underdog": "ISU +7.0",
-      "tagged_at": "2026-12-25T21:06:29.710631+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886062+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Mostly Clear",
         "description": "",
-        "temperatureF": 48,
-        "temp": 48,
+        "temperatureF": 42,
+        "temp": 42,
         "windSpeedMph": 10.0,
         "wind": 10.0,
         "rainChancePct": 0
@@ -6139,47 +6094,54 @@
       "spread": -7.5,
       "favorite": "KC -7.5",
       "underdog": "LAC +7.5",
-      "tagged_at": "2026-12-25T21:06:29.710634+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886065+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Mostly Clear",
         "description": "",
-        "temperatureF": 68,
-        "temp": 68,
-        "windSpeedMph": 10.0,
-        "wind": 10.0,
-        "rainChancePct": 2
+        "temperatureF": 61,
+        "temp": 61,
+        "windSpeedMph": 5.0,
+        "wind": 5.0,
+        "rainChancePct": 1
       },
       "weatherRisk": {
         "risk": 0
       },
       "home_injuries": [
         {
-          "player": "Isaiah World",
+          "player": "Daiyan Henley",
           "status": "Out",
-          "position": "OT",
+          "position": "LB",
           "unavailable": true,
-          "reported_at": "2026-12-24T01:02Z"
+          "reported_at": "2026-12-25T23:24Z"
         },
         {
           "player": "Kimani Vidal",
           "status": "Questionable",
           "position": "RB",
           "unavailable": false,
-          "reported_at": "2026-12-23T23:12Z"
+          "reported_at": "2026-12-25T22:08Z"
+        },
+        {
+          "player": "David Njoku",
+          "status": "Questionable",
+          "position": "TE",
+          "unavailable": false,
+          "reported_at": "2026-12-25T22:05Z"
         },
         {
           "player": "Tre' Harris",
-          "status": "Questionable",
+          "status": "Out",
           "position": "WR",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:09Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T22:02Z"
         },
         {
-          "player": "Daiyan Henley",
-          "status": "Questionable",
-          "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
+          "player": "Isaiah World",
+          "status": "Out",
+          "position": "OT",
+          "unavailable": true,
+          "reported_at": "2026-12-24T01:02Z"
         },
         {
           "player": "RJ Mickens",
@@ -6191,11 +6153,18 @@
       ],
       "away_injuries": [
         {
-          "player": "L'Jarius Sneed",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:16Z"
+          "player": "Felix Anudike-Uzomah",
+          "status": "Out",
+          "position": "DE",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:26Z"
+        },
+        {
+          "player": "Omarr Norman-Lott",
+          "status": "Out",
+          "position": "DT",
+          "unavailable": true,
+          "reported_at": "2026-12-25T22:07Z"
         },
         {
           "player": "Creed Humphrey",
@@ -6205,20 +6174,6 @@
           "reported_at": "2026-12-23T18:03Z"
         },
         {
-          "player": "Felix Anudike-Uzomah",
-          "status": "Doubtful",
-          "position": "DE",
-          "unavailable": true,
-          "reported_at": "2026-12-22T04:44Z"
-        },
-        {
-          "player": "Omarr Norman-Lott",
-          "status": "Questionable",
-          "position": "DT",
-          "unavailable": false,
-          "reported_at": "2026-12-22T00:22Z"
-        },
-        {
           "player": "Melvin Smith Jr.",
           "status": "Injured Reserve",
           "position": "CB",
@@ -6226,12 +6181,12 @@
           "reported_at": "2026-12-17T01:53Z"
         }
       ],
-      "injury_count_home": 1,
-      "injury_count_away": 2,
-      "injury_questionable_home": 4,
-      "injury_questionable_away": 3,
-      "injury_recent_home": 1,
-      "injury_recent_away": 0,
+      "injury_count_home": 3,
+      "injury_count_away": 3,
+      "injury_questionable_home": 3,
+      "injury_questionable_away": 1,
+      "injury_recent_home": 2,
+      "injury_recent_away": 2,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
@@ -6318,8 +6273,15 @@
       "spread": -1.5,
       "favorite": "ATL -1.5",
       "underdog": "NO +1.5",
-      "tagged_at": "2026-12-25T21:06:29.710636+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886069+00:00",
       "home_injuries": [
+        {
+          "player": "Billy Bowman Jr.",
+          "status": "Out",
+          "position": "CB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T22:39Z"
+        },
         {
           "player": "Bijan Robinson",
           "status": "Out",
@@ -6335,55 +6297,27 @@
           "reported_at": "2026-12-25T20:38Z"
         },
         {
-          "player": "Kendal Daniels",
-          "status": "Questionable",
-          "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T18:32Z"
-        },
-        {
           "player": "C.J. Henderson",
           "status": "Questionable",
           "position": "CB",
           "unavailable": false,
           "reported_at": "2026-12-24T18:10Z"
-        },
-        {
-          "player": "Cameron Thomas",
-          "status": "Questionable",
-          "position": "DE",
-          "unavailable": false,
-          "reported_at": "2026-12-24T18:09Z"
-        },
-        {
-          "player": "DeMarcco Hellams",
-          "status": "Questionable",
-          "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-23T20:56Z"
         }
       ],
       "away_injuries": [
         {
-          "player": "Christian Braswell",
-          "status": "Questionable",
+          "player": "Martin Emerson Jr.",
+          "status": "Out",
           "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T19:56Z"
-        },
-        {
-          "player": "Pete Werner",
-          "status": "Questionable",
-          "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T00:33Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:32Z"
         },
         {
           "player": "Anfernee Jennings",
-          "status": "Questionable",
+          "status": "Out",
           "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:29Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T22:21Z"
         },
         {
           "player": "Barion Brown",
@@ -6393,13 +6327,6 @@
           "reported_at": "2026-12-23T00:52Z"
         },
         {
-          "player": "Martin Emerson Jr.",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
-        },
-        {
           "player": "Tyler Shough",
           "status": "Out",
           "position": "QB",
@@ -6407,12 +6334,12 @@
           "reported_at": "2026-12-21T19:53Z"
         }
       ],
-      "injury_count_home": 2,
-      "injury_count_away": 2,
-      "injury_questionable_home": 4,
-      "injury_questionable_away": 4,
-      "injury_recent_home": 2,
-      "injury_recent_away": 0,
+      "injury_count_home": 3,
+      "injury_count_away": 4,
+      "injury_questionable_home": 1,
+      "injury_questionable_away": 0,
+      "injury_recent_home": 3,
+      "injury_recent_away": 2,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
@@ -6499,15 +6426,15 @@
       "spread": -6.0,
       "favorite": "CLE -6.0",
       "underdog": "IND +6.0",
-      "tagged_at": "2026-12-25T21:06:29.710639+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886072+00:00",
       "weather": {
-        "summary": "Mostly Sunny",
+        "summary": "Mostly Clear",
         "description": "",
-        "temperatureF": 33,
-        "temp": 33,
-        "windSpeedMph": 21.0,
-        "wind": 21.0,
-        "rainChancePct": 5
+        "temperatureF": 31,
+        "temp": 31,
+        "windSpeedMph": 16.0,
+        "wind": 16.0,
+        "rainChancePct": 0
       },
       "weatherRisk": {
         "risk": 1
@@ -6551,13 +6478,6 @@
           "reported_at": "2026-12-24T18:09Z"
         },
         {
-          "player": "Akeem Davis-Gaither",
-          "status": "Injured Reserve",
-          "position": "LB",
-          "unavailable": true,
-          "reported_at": "2026-12-23T00:39Z"
-        },
-        {
           "player": "CJ Allen",
           "status": "Injured Reserve",
           "position": "LB",
@@ -6587,7 +6507,7 @@
         }
       ],
       "injury_count_home": 2,
-      "injury_count_away": 6,
+      "injury_count_away": 5,
       "injury_questionable_home": 2,
       "injury_questionable_away": 0,
       "injury_recent_home": 2,
@@ -6678,14 +6598,21 @@
       "spread": -2.5,
       "favorite": "DAL -2.5",
       "underdog": "NYG +2.5",
-      "tagged_at": "2026-12-25T21:06:29.710642+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886075+00:00",
       "home_injuries": [
+        {
+          "player": "Camden Brown",
+          "status": "Out",
+          "position": "WR",
+          "unavailable": true,
+          "reported_at": "2026-12-26T02:15Z"
+        },
         {
           "player": "Tyler Goodson",
           "status": "Injured Reserve",
           "position": "RB",
           "unavailable": true,
-          "reported_at": "2026-12-24T22:33Z"
+          "reported_at": "2026-12-26T00:32Z"
         },
         {
           "player": "Otito Ogbonnia",
@@ -6693,20 +6620,6 @@
           "position": "DT",
           "unavailable": false,
           "reported_at": "2026-12-23T23:19Z"
-        },
-        {
-          "player": "Camden Brown",
-          "status": "Questionable",
-          "position": "WR",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:19Z"
-        },
-        {
-          "player": "Shavon Revel Jr.",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-23T19:26Z"
         },
         {
           "player": "DaRon Bland",
@@ -6723,13 +6636,6 @@
           "reported_at": "2026-12-23T18:10Z"
         },
         {
-          "player": "Cobie Durant",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-20T23:55Z"
-        },
-        {
           "player": "T.J. Bass",
           "status": "Injured Reserve",
           "position": "G",
@@ -6738,6 +6644,13 @@
         }
       ],
       "away_injuries": [
+        {
+          "player": "Darnell Mooney",
+          "status": "Questionable",
+          "position": "WR",
+          "unavailable": false,
+          "reported_at": "2026-12-25T23:18Z"
+        },
         {
           "player": "Kayvon Thibodeaux",
           "status": "Questionable",
@@ -6751,13 +6664,6 @@
           "position": "TE",
           "unavailable": false,
           "reported_at": "2026-12-24T21:59Z"
-        },
-        {
-          "player": "Darnell Mooney",
-          "status": "Questionable",
-          "position": "WR",
-          "unavailable": false,
-          "reported_at": "2026-12-24T21:28Z"
         },
         {
           "player": "Jaxson Dart",
@@ -6788,17 +6694,17 @@
           "reported_at": "2026-12-20T18:50Z"
         }
       ],
-      "injury_count_home": 4,
+      "injury_count_home": 5,
       "injury_count_away": 1,
-      "injury_questionable_home": 4,
+      "injury_questionable_home": 1,
       "injury_questionable_away": 6,
-      "injury_recent_home": 1,
+      "injury_recent_home": 2,
       "injury_recent_away": 0,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": 9.2,
-      "rest_diff_days": -1,
+      "rest_diff_days": 0,
       "elo_diff": 42.1,
       "home_elo": 1471.4,
       "away_elo": 1429.3,
@@ -6880,14 +6786,14 @@
       "spread": -2.5,
       "favorite": "PIT -2.5",
       "underdog": "TEN +2.5",
-      "tagged_at": "2026-12-25T21:06:29.710645+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886079+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 45,
-        "temp": 45,
-        "windSpeedMph": 10.0,
-        "wind": 10.0,
+        "temperatureF": 37,
+        "temp": 37,
+        "windSpeedMph": 5.0,
+        "wind": 5.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -6899,7 +6805,14 @@
           "status": "Out",
           "position": "DE",
           "unavailable": true,
-          "reported_at": "2026-12-25T20:07Z"
+          "reported_at": "2026-12-25T22:18Z"
+        },
+        {
+          "player": "Truman Jones",
+          "status": "Out",
+          "position": "DE",
+          "unavailable": true,
+          "reported_at": "2026-12-25T22:00Z"
         },
         {
           "player": "Carnell Tate",
@@ -6923,13 +6836,6 @@
           "reported_at": "2026-12-23T17:41Z"
         },
         {
-          "player": "Truman Jones",
-          "status": "Questionable",
-          "position": "DE",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
-        },
-        {
           "player": "Tommy Townsend",
           "status": "Injured Reserve",
           "position": "P",
@@ -6950,7 +6856,21 @@
           "status": "Questionable",
           "position": "TE",
           "unavailable": false,
-          "reported_at": "2026-12-24T20:47Z"
+          "reported_at": "2026-12-25T22:14Z"
+        },
+        {
+          "player": "Chris Boswell",
+          "status": "Questionable",
+          "position": "PK",
+          "unavailable": false,
+          "reported_at": "2026-12-25T22:13Z"
+        },
+        {
+          "player": "Sean Murphy-Bunting",
+          "status": "Out",
+          "position": "CB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T21:57Z"
         },
         {
           "player": "Mason McCormick",
@@ -6981,13 +6901,6 @@
           "reported_at": "2026-12-23T16:02Z"
         },
         {
-          "player": "Sean Murphy-Bunting",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
-        },
-        {
           "player": "Donte Kent",
           "status": "Out",
           "position": "CB",
@@ -6995,9 +6908,9 @@
           "reported_at": "2026-12-19T02:17Z"
         }
       ],
-      "injury_count_home": 6,
-      "injury_count_away": 4,
-      "injury_questionable_home": 1,
+      "injury_count_home": 7,
+      "injury_count_away": 5,
+      "injury_questionable_home": 0,
       "injury_questionable_away": 3,
       "injury_recent_home": 3,
       "injury_recent_away": 1,
@@ -7087,54 +7000,40 @@
       "spread": -15.5,
       "favorite": "BUF -15.5",
       "underdog": "MIA +15.5",
-      "tagged_at": "2026-12-25T21:06:29.710647+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886082+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Mostly Cloudy",
         "description": "",
-        "temperatureF": 61,
-        "temp": 61,
-        "windSpeedMph": 16.0,
-        "wind": 16.0,
+        "temperatureF": 56,
+        "temp": 56,
+        "windSpeedMph": 12.0,
+        "wind": 12.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
-        "risk": 1
+        "risk": 0
       },
       "home_injuries": [
         {
           "player": "Jalen Reagor",
-          "status": "Doubtful",
+          "status": "Out",
           "position": "WR",
           "unavailable": true,
-          "reported_at": "2026-12-24T16:07Z"
-        },
-        {
-          "player": "Jaylen Wright",
-          "status": "Questionable",
-          "position": "RB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T15:59Z"
-        },
-        {
-          "player": "Ollie Gordon II",
-          "status": "Questionable",
-          "position": "RB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T15:46Z"
+          "reported_at": "2026-12-25T22:55Z"
         },
         {
           "player": "Jonah Savaiinaea",
-          "status": "Questionable",
+          "status": "Out",
           "position": "G",
-          "unavailable": false,
-          "reported_at": "2026-12-24T00:56Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T21:40Z"
         },
         {
           "player": "Zayne Anderson",
-          "status": "Questionable",
+          "status": "Out",
           "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-23T22:41Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T21:40Z"
         },
         {
           "player": "JuJu Brents",
@@ -7142,13 +7041,6 @@
           "position": "CB",
           "unavailable": false,
           "reported_at": "2026-12-23T22:41Z"
-        },
-        {
-          "player": "Dante Trader Jr.",
-          "status": "Questionable",
-          "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
         },
         {
           "player": "Trey Moore",
@@ -7230,20 +7122,20 @@
           "reported_at": "2026-12-15T19:25Z"
         }
       ],
-      "injury_count_home": 2,
+      "injury_count_home": 4,
       "injury_count_away": 10,
-      "injury_questionable_home": 6,
+      "injury_questionable_home": 1,
       "injury_questionable_away": 0,
-      "injury_recent_home": 1,
+      "injury_recent_home": 3,
       "injury_recent_away": 8,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": -7.2,
-      "rest_diff_days": 0,
-      "elo_diff": -300.7,
+      "rest_diff_days": 5,
+      "elo_diff": -308.9,
       "home_elo": 1391.6,
-      "away_elo": 1692.3,
+      "away_elo": 1700.5,
       "travel_km": 1875.8,
       "power_diff": -10.0,
       "off_def_mismatch": -3.4,
@@ -7322,40 +7214,40 @@
       "spread": -3.5,
       "favorite": "MIN -3.5",
       "underdog": "NYJ +3.5",
-      "tagged_at": "2026-12-25T21:06:29.710650+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886085+00:00",
       "weather": {
-        "summary": "Partly Sunny",
+        "summary": "Partly Cloudy",
         "description": "",
-        "temperatureF": 36,
-        "temp": 36,
-        "windSpeedMph": 16.0,
-        "wind": 16.0,
+        "temperatureF": 37,
+        "temp": 37,
+        "windSpeedMph": 14.0,
+        "wind": 14.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
-        "risk": 1
+        "risk": 0
       },
       "home_injuries": [
         {
-          "player": "Dylan Parham",
+          "player": "David Bailey",
           "status": "Questionable",
-          "position": "G",
+          "position": "LB",
           "unavailable": false,
-          "reported_at": "2026-12-24T16:23Z"
+          "reported_at": "2026-12-25T23:13Z"
         },
         {
           "player": "Jeremy Ruckert",
           "status": "Questionable",
           "position": "TE",
           "unavailable": false,
-          "reported_at": "2026-12-24T16:11Z"
+          "reported_at": "2026-12-25T23:07Z"
         },
         {
-          "player": "David Bailey",
+          "player": "Dylan Parham",
           "status": "Questionable",
-          "position": "LB",
+          "position": "G",
           "unavailable": false,
-          "reported_at": "2026-12-24T15:57Z"
+          "reported_at": "2026-12-24T16:23Z"
         },
         {
           "player": "Tyler Baron",
@@ -7405,7 +7297,7 @@
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": -5.5,
-      "rest_diff_days": 1,
+      "rest_diff_days": 0,
       "elo_diff": -242.9,
       "home_elo": 1363.3,
       "away_elo": 1606.2,
@@ -7487,14 +7379,14 @@
       "spread": -4.5,
       "favorite": "LAR -4.5",
       "underdog": "TB +4.5",
-      "tagged_at": "2026-12-25T21:06:29.710653+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886089+00:00",
       "weather": {
-        "summary": "Mostly Cloudy",
+        "summary": "Partly Cloudy",
         "description": "",
-        "temperatureF": 50,
-        "temp": 50,
-        "windSpeedMph": 9.0,
-        "wind": 9.0,
+        "temperatureF": 42,
+        "temp": 42,
+        "windSpeedMph": 5.0,
+        "wind": 5.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -7502,25 +7394,25 @@
       },
       "home_injuries": [
         {
-          "player": "Bucky Irving",
-          "status": "Out",
-          "position": "RB",
-          "unavailable": true,
-          "reported_at": "2026-12-25T20:50Z"
-        },
-        {
           "player": "Alex Anzalone",
           "status": "Questionable",
           "position": "LB",
           "unavailable": false,
-          "reported_at": "2026-12-24T20:21Z"
+          "reported_at": "2026-12-25T22:53Z"
         },
         {
           "player": "Antoine Winfield Jr.",
-          "status": "Questionable",
+          "status": "Out",
           "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-23T20:48Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T22:51Z"
+        },
+        {
+          "player": "Bucky Irving",
+          "status": "Out",
+          "position": "RB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T20:58Z"
         },
         {
           "player": "Tristan Wirfs",
@@ -7553,18 +7445,53 @@
       ],
       "away_injuries": [
         {
+          "player": "Emmanuel Forbes Jr.",
+          "status": "Questionable",
+          "position": "CB",
+          "unavailable": false,
+          "reported_at": "2026-12-26T02:00Z"
+        },
+        {
+          "player": "Ty Simpson",
+          "status": "Out",
+          "position": "QB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:57Z"
+        },
+        {
+          "player": "Brennan Presley",
+          "status": "Out",
+          "position": "WR",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:52Z"
+        },
+        {
+          "player": "Maximus Pulley",
+          "status": "Out",
+          "position": "S",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:52Z"
+        },
+        {
           "player": "Omar Speights",
           "status": "Out",
           "position": "LB",
           "unavailable": true,
-          "reported_at": "2026-12-24T22:35Z"
+          "reported_at": "2026-12-25T23:52Z"
         },
         {
-          "player": "Myles Garrett",
-          "status": "Questionable",
+          "player": "Larrell Murchison",
+          "status": "Out",
           "position": "DE",
-          "unavailable": false,
-          "reported_at": "2026-12-24T22:10Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:52Z"
+        },
+        {
+          "player": "Desjuan Johnson",
+          "status": "Out",
+          "position": "DE",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:52Z"
         },
         {
           "player": "Davante Adams",
@@ -7588,20 +7515,20 @@
           "reported_at": "2026-12-14T22:39Z"
         }
       ],
-      "injury_count_home": 4,
-      "injury_count_away": 4,
-      "injury_questionable_home": 3,
+      "injury_count_home": 5,
+      "injury_count_away": 9,
+      "injury_questionable_home": 2,
       "injury_questionable_away": 1,
-      "injury_recent_home": 1,
-      "injury_recent_away": 2,
+      "injury_recent_home": 2,
+      "injury_recent_away": 6,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": -9.25,
-      "rest_diff_days": 1,
-      "elo_diff": -117.5,
+      "rest_diff_days": 5,
+      "elo_diff": -118.3,
       "home_elo": 1464.7,
-      "away_elo": 1582.2,
+      "away_elo": 1583.0,
       "travel_km": 3469.4,
       "power_diff": -0.6,
       "off_def_mismatch": 0.2,
@@ -7680,14 +7607,14 @@
       "spread": -3.5,
       "favorite": "SEA -3.5",
       "underdog": "CAR +3.5",
-      "tagged_at": "2026-12-25T21:06:29.710657+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886092+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Clear",
         "description": "",
-        "temperatureF": 43,
-        "temp": 43,
-        "windSpeedMph": 10.0,
-        "wind": 10.0,
+        "temperatureF": 33,
+        "temp": 33,
+        "windSpeedMph": 5.0,
+        "wind": 5.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -7696,38 +7623,24 @@
       "home_injuries": [
         {
           "player": "Darren Waller",
-          "status": "Questionable",
+          "status": "Doubtful",
           "position": "TE",
-          "unavailable": false,
-          "reported_at": "2026-12-24T20:18Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:12Z"
+        },
+        {
+          "player": "Patrick Jones II",
+          "status": "Out",
+          "position": "LB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:04Z"
         },
         {
           "player": "Jalen Coker",
           "status": "Questionable",
           "position": "WR",
           "unavailable": false,
-          "reported_at": "2026-12-24T20:04Z"
-        },
-        {
-          "player": "Damien Lewis",
-          "status": "Questionable",
-          "position": "G",
-          "unavailable": false,
-          "reported_at": "2026-12-23T20:37Z"
-        },
-        {
-          "player": "Devin Lloyd",
-          "status": "Doubtful",
-          "position": "LB",
-          "unavailable": true,
-          "reported_at": "2026-12-22T12:23Z"
-        },
-        {
-          "player": "Patrick Jones II",
-          "status": "Questionable",
-          "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
+          "reported_at": "2026-12-25T20:53Z"
         },
         {
           "player": "Ikem Ekwonu",
@@ -7760,32 +7673,60 @@
       ],
       "away_injuries": [
         {
-          "player": "Julian Neal",
-          "status": "Injured Reserve",
-          "position": "CB",
+          "player": "Irv Charles",
+          "status": "Out",
+          "position": "WR",
           "unavailable": true,
-          "reported_at": "2026-12-24T22:54Z"
+          "reported_at": "2026-12-26T00:00Z"
+        },
+        {
+          "player": "Nick Mullens",
+          "status": "Out",
+          "position": "QB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:56Z"
+        },
+        {
+          "player": "Chase Lundt",
+          "status": "Out",
+          "position": "OT",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:55Z"
+        },
+        {
+          "player": "Bobby Hart",
+          "status": "Out",
+          "position": "OT",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:55Z"
         },
         {
           "player": "Josh Jobe",
           "status": "Out",
           "position": "CB",
           "unavailable": true,
-          "reported_at": "2026-12-24T22:24Z"
+          "reported_at": "2026-12-25T23:55Z"
         },
         {
           "player": "Zach Charbonnet",
           "status": "Out",
           "position": "RB",
           "unavailable": true,
-          "reported_at": "2026-12-24T21:03Z"
+          "reported_at": "2026-12-25T23:55Z"
         },
         {
-          "player": "Irv Charles",
-          "status": "Questionable",
-          "position": "WR",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:38Z"
+          "player": "Deven Eastern",
+          "status": "Out",
+          "position": "DT",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:55Z"
+        },
+        {
+          "player": "Julian Neal",
+          "status": "Injured Reserve",
+          "position": "CB",
+          "unavailable": true,
+          "reported_at": "2026-12-24T22:54Z"
         },
         {
           "player": "George Holani",
@@ -7795,20 +7736,20 @@
           "reported_at": "2026-12-22T00:25Z"
         }
       ],
-      "injury_count_home": 5,
-      "injury_count_away": 4,
-      "injury_questionable_home": 4,
-      "injury_questionable_away": 1,
-      "injury_recent_home": 0,
-      "injury_recent_away": 3,
+      "injury_count_home": 6,
+      "injury_count_away": 9,
+      "injury_questionable_home": 1,
+      "injury_questionable_away": 0,
+      "injury_recent_home": 2,
+      "injury_recent_away": 8,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": -7.0,
-      "rest_diff_days": 0,
-      "elo_diff": -161.1,
+      "rest_diff_days": 5,
+      "elo_diff": -160.3,
       "home_elo": 1449.6,
-      "away_elo": 1610.7,
+      "away_elo": 1609.9,
       "travel_km": 3670.6,
       "power_diff": -7.7,
       "off_def_mismatch": -0.1,
@@ -7887,7 +7828,7 @@
       "spread": -3.0,
       "favorite": "LV -3.0",
       "underdog": "ARI +3.0",
-      "tagged_at": "2026-12-25T21:06:29.710660+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886095+00:00",
       "home_injuries": [
         {
           "player": "Karson Sharar",
@@ -7902,13 +7843,6 @@
           "position": "QB",
           "unavailable": true,
           "reported_at": "2026-12-25T19:22Z"
-        },
-        {
-          "player": "Jeremiyah Love",
-          "status": "Questionable",
-          "position": "RB",
-          "unavailable": false,
-          "reported_at": "2026-12-25T19:11Z"
         },
         {
           "player": "Jayden Williams",
@@ -7939,13 +7873,6 @@
           "reported_at": "2026-12-24T00:10Z"
         },
         {
-          "player": "Cody Simon",
-          "status": "Questionable",
-          "position": "LB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T00:10Z"
-        },
-        {
           "player": "Andrew Wingard",
           "status": "Injured Reserve",
           "position": "S",
@@ -7969,52 +7896,38 @@
       ],
       "away_injuries": [
         {
-          "player": "Jeremy Chinn",
-          "status": "Questionable",
-          "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-24T22:21Z"
-        },
-        {
           "player": "Maxx Crosby",
           "status": "Questionable",
           "position": "DE",
           "unavailable": false,
-          "reported_at": "2026-12-24T22:17Z"
-        },
-        {
-          "player": "Adam Butler",
-          "status": "Questionable",
-          "position": "DT",
-          "unavailable": false,
-          "reported_at": "2026-12-24T21:53Z"
-        },
-        {
-          "player": "Folorunso Fatukasi",
-          "status": "Questionable",
-          "position": "DT",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:24Z"
+          "reported_at": "2026-12-26T01:20Z"
         },
         {
           "player": "Michael Mayer",
-          "status": "Questionable",
+          "status": "Out",
           "position": "TE",
-          "unavailable": false,
-          "reported_at": "2026-12-23T23:00Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:44Z"
+        },
+        {
+          "player": "Jeremy Chinn",
+          "status": "Out",
+          "position": "S",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:41Z"
         }
       ],
       "injury_count_home": 7,
-      "injury_count_away": 0,
-      "injury_questionable_home": 4,
-      "injury_questionable_away": 5,
-      "injury_recent_home": 5,
-      "injury_recent_away": 0,
+      "injury_count_away": 2,
+      "injury_questionable_home": 2,
+      "injury_questionable_away": 1,
+      "injury_recent_home": 2,
+      "injury_recent_away": 2,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": 6.0,
-      "rest_diff_days": 1,
+      "rest_diff_days": 0,
       "elo_diff": -8.8,
       "home_elo": 1362.3,
       "away_elo": 1371.1,
@@ -8096,15 +8009,15 @@
       "spread": -3.5,
       "favorite": "CHI -3.5",
       "underdog": "DET +3.5",
-      "tagged_at": "2026-12-25T21:06:29.710662+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886099+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Mostly Cloudy",
         "description": "",
-        "temperatureF": 33,
-        "temp": 33,
-        "windSpeedMph": 15.0,
-        "wind": 15.0,
-        "rainChancePct": 0
+        "temperatureF": 37,
+        "temp": 37,
+        "windSpeedMph": 20.0,
+        "wind": 20.0,
+        "rainChancePct": 1
       },
       "weatherRisk": {
         "risk": 1
@@ -8115,7 +8028,7 @@
           "status": "Questionable",
           "position": "RB",
           "unavailable": false,
-          "reported_at": "2026-12-25T20:55Z"
+          "reported_at": "2026-12-25T22:55Z"
         },
         {
           "player": "Jonah Jackson",
@@ -8190,25 +8103,25 @@
       ],
       "away_injuries": [
         {
-          "player": "Devin Cochran",
-          "status": "Questionable",
-          "position": "OT",
-          "unavailable": false,
-          "reported_at": "2026-12-25T15:09Z"
-        },
-        {
           "player": "Isiah Pacheco",
           "status": "Questionable",
           "position": "RB",
           "unavailable": false,
-          "reported_at": "2026-12-24T22:00Z"
+          "reported_at": "2026-12-25T23:24Z"
         },
         {
           "player": "Amon-Ra St. Brown",
           "status": "Questionable",
           "position": "WR",
           "unavailable": false,
-          "reported_at": "2026-12-24T21:43Z"
+          "reported_at": "2026-12-25T21:27Z"
+        },
+        {
+          "player": "Devin Cochran",
+          "status": "Questionable",
+          "position": "OT",
+          "unavailable": false,
+          "reported_at": "2026-12-25T15:09Z"
         },
         {
           "player": "Cade Mays",
@@ -8272,12 +8185,12 @@
       "injury_questionable_home": 2,
       "injury_questionable_away": 5,
       "injury_recent_home": 9,
-      "injury_recent_away": 1,
+      "injury_recent_away": 0,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": -3.2,
-      "rest_diff_days": -4,
+      "rest_diff_days": -5,
       "elo_diff": -64.5,
       "home_elo": 1569.4,
       "away_elo": 1633.9,
@@ -8359,14 +8272,14 @@
       "spread": -16.5,
       "favorite": "SF -16.5",
       "underdog": "PHI +16.5",
-      "tagged_at": "2026-12-25T21:06:29.710665+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886102+00:00",
       "weather": {
-        "summary": "Sunny",
+        "summary": "Partly Cloudy",
         "description": "",
-        "temperatureF": 57,
-        "temp": 57,
-        "windSpeedMph": 6.0,
-        "wind": 6.0,
+        "temperatureF": 48,
+        "temp": 48,
+        "windSpeedMph": 9.0,
+        "wind": 9.0,
         "rainChancePct": 0
       },
       "weatherRisk": {
@@ -8374,39 +8287,39 @@
       },
       "home_injuries": [
         {
-          "player": "Deebo Samuel Sr.",
-          "status": "Questionable",
-          "position": "WR",
-          "unavailable": false,
-          "reported_at": "2026-12-24T21:23Z"
+          "player": "Deommodore Lenoir",
+          "status": "Out",
+          "position": "CB",
+          "unavailable": true,
+          "reported_at": "2026-12-25T23:20Z"
         },
         {
-          "player": "Mike Evans",
+          "player": "Dre Greenlaw",
           "status": "Questionable",
-          "position": "WR",
+          "position": "LB",
           "unavailable": false,
-          "reported_at": "2026-12-24T21:19Z"
+          "reported_at": "2026-12-25T23:18Z"
         },
         {
           "player": "Dominick Puni",
-          "status": "Questionable",
+          "status": "Out",
           "position": "G",
-          "unavailable": false,
-          "reported_at": "2026-12-24T02:27Z"
+          "unavailable": true,
+          "reported_at": "2026-12-25T21:57Z"
         },
         {
-          "player": "Upton Stout",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T02:27Z"
+          "player": "Deebo Samuel Sr.",
+          "status": "Out",
+          "position": "WR",
+          "unavailable": true,
+          "reported_at": "2026-12-25T21:18Z"
         },
         {
-          "player": "Siran Neal",
-          "status": "Questionable",
-          "position": "S",
-          "unavailable": false,
-          "reported_at": "2026-12-24T02:26Z"
+          "player": "Mike Evans",
+          "status": "Out",
+          "position": "WR",
+          "unavailable": true,
+          "reported_at": "2026-12-25T21:15Z"
         },
         {
           "player": "Isaac Guerendo",
@@ -8421,13 +8334,6 @@
           "position": "WR",
           "unavailable": true,
           "reported_at": "2026-12-23T19:57Z"
-        },
-        {
-          "player": "Deommodore Lenoir",
-          "status": "Questionable",
-          "position": "CB",
-          "unavailable": false,
-          "reported_at": "2026-12-22T12:23Z"
         }
       ],
       "away_injuries": [
@@ -8481,11 +8387,11 @@
           "reported_at": "2026-12-24T23:48Z"
         }
       ],
-      "injury_count_home": 2,
+      "injury_count_home": 6,
       "injury_count_away": 6,
-      "injury_questionable_home": 6,
+      "injury_questionable_home": 1,
       "injury_questionable_away": 1,
-      "injury_recent_home": 1,
+      "injury_recent_home": 4,
       "injury_recent_away": 6,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
@@ -8573,61 +8479,54 @@
       "spread": -3.5,
       "favorite": "DEN -3.5",
       "underdog": "NE +3.5",
-      "tagged_at": "2026-12-25T21:06:29.710668+00:00",
+      "tagged_at": "2026-12-26T03:08:30.886105+00:00",
       "weather": {
-        "summary": "Mostly Sunny",
+        "summary": "Mostly Clear",
         "description": "",
-        "temperatureF": 41,
-        "temp": 41,
-        "windSpeedMph": 9.0,
-        "wind": 9.0,
-        "rainChancePct": 1
+        "temperatureF": 32,
+        "temp": 32,
+        "windSpeedMph": 14.0,
+        "wind": 14.0,
+        "rainChancePct": 0
       },
       "weatherRisk": {
         "risk": 0
       },
       "home_injuries": [
         {
-          "player": "Drake Maye",
+          "player": "Reggie Gilliam",
           "status": "Out",
-          "position": "QB",
+          "position": "FB",
           "unavailable": true,
-          "reported_at": "2026-12-25T17:22Z"
-        },
-        {
-          "player": "Tommy DeVito",
-          "status": "Questionable",
-          "position": "QB",
-          "unavailable": false,
-          "reported_at": "2026-12-25T17:20Z"
-        },
-        {
-          "player": "Rhamondre Stevenson",
-          "status": "Questionable",
-          "position": "RB",
-          "unavailable": false,
-          "reported_at": "2026-12-24T21:23Z"
+          "reported_at": "2026-12-25T22:32Z"
         },
         {
           "player": "TreVeyon Henderson",
           "status": "Injured Reserve",
           "position": "RB",
           "unavailable": true,
-          "reported_at": "2026-12-24T18:55Z"
+          "reported_at": "2026-12-25T21:46Z"
         },
         {
-          "player": "Morgan Moses",
+          "player": "Tommy DeVito",
           "status": "Questionable",
-          "position": "OT",
+          "position": "QB",
           "unavailable": false,
-          "reported_at": "2026-12-23T21:22Z"
+          "reported_at": "2026-12-25T21:27Z"
         },
         {
-          "player": "Reggie Gilliam",
-          "status": "Doubtful",
-          "position": "FB",
+          "player": "Rhamondre Stevenson",
+          "status": "Questionable",
+          "position": "RB",
+          "unavailable": false,
+          "reported_at": "2026-12-25T21:19Z"
+        },
+        {
+          "player": "Drake Maye",
+          "status": "Out",
+          "position": "QB",
           "unavailable": true,
-          "reported_at": "2026-12-23T20:28Z"
+          "reported_at": "2026-12-25T17:22Z"
         },
         {
           "player": "Caleb Lomu",
@@ -8638,6 +8537,13 @@
         }
       ],
       "away_injuries": [
+        {
+          "player": "Riley Moss",
+          "status": "Questionable",
+          "position": "CB",
+          "unavailable": false,
+          "reported_at": "2026-12-25T23:10Z"
+        },
         {
           "player": "Sam Ehlinger",
           "status": "Out",
@@ -8690,18 +8596,18 @@
       ],
       "injury_count_home": 4,
       "injury_count_away": 7,
-      "injury_questionable_home": 3,
-      "injury_questionable_away": 0,
-      "injury_recent_home": 2,
+      "injury_questionable_home": 2,
+      "injury_questionable_away": 1,
+      "injury_recent_home": 3,
       "injury_recent_away": 7,
       "ref_home_bias": 0.0,
       "ref_over_bias": 0.0,
       "ref_consistency": 10.0,
       "h2h_margin_avg": 3.0,
-      "rest_diff_days": -1,
-      "elo_diff": -89.2,
+      "rest_diff_days": 4,
+      "elo_diff": -81.0,
       "home_elo": 1539.8,
-      "away_elo": 1629.0,
+      "away_elo": 1620.8,
       "travel_km": 2828.7,
       "power_diff": -0.6,
       "off_def_mismatch": 0.6,
@@ -8730,5 +8636,5 @@
       "spread_moves": 0
     }
   ],
-  "weather_merged_at": "2026-12-25T21:06:41.728414"
+  "weather_merged_at": "2026-12-26T03:08:46.783833"
 }
